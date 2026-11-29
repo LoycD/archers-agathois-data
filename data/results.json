@@ -1,9 +1,370 @@
 {
   "version": 4,
-  "updated_at": "2026-11-29T07:38:28+00:00",
+  "updated_at": "2026-11-29T20:40:16+00:00",
   "source": "FFTA official competition result PDFs",
   "parser": "multi-discipline-v4.1-tae-sections",
   "results": [
+    {
+      "id": "6abec1beb1a0f57eb8bda7a3",
+      "licence": "1051723P",
+      "name": "Claude Calbet",
+      "date": "2026-11-28",
+      "competition": "TIR EN SALLE 2X18M SELECTIF FRANCE - Tir a 18m (2X18M)",
+      "place": "FRONTIGNAN",
+      "discipline": "18m",
+      "category": "S3HCO",
+      "departure": 1,
+      "series": [
+        193,
+        193
+      ],
+      "score": 386,
+      "rank": 5,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134126_20261128_77204.pdf"
+    },
+    {
+      "id": "65cfcd6166e8e25b79f94606",
+      "licence": "1040387P",
+      "name": "Pascal Germain",
+      "date": "2026-11-28",
+      "competition": "TIR EN SALLE 2X18M SELECTIF FRANCE - Tir a 18m (2X18M)",
+      "place": "FRONTIGNAN",
+      "discipline": "18m",
+      "category": "S2HCO",
+      "departure": 1,
+      "series": [
+        258,
+        255
+      ],
+      "score": 513,
+      "rank": 3,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134126_20261128_77204.pdf"
+    },
+    {
+      "id": "ad399ec296c0ff2c60f60aae",
+      "licence": "1039541B",
+      "name": "Louane Peyre",
+      "date": "2026-11-28",
+      "competition": "TIR EN SALLE 2X18M SELECTIF FRANCE - Tir a 18m (2X18M)",
+      "place": "FRONTIGNAN",
+      "discipline": "18m",
+      "category": "U15FCO",
+      "departure": 1,
+      "series": [
+        202,
+        220
+      ],
+      "score": 422,
+      "rank": 1,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134126_20261128_77204.pdf"
+    },
+    {
+      "id": "e503182ef06e1701829a1d87",
+      "licence": "1039535V",
+      "name": "Elodie Peyre",
+      "date": "2026-11-28",
+      "competition": "TIR EN SALLE 2X18M SELECTIF FRANCE - Tir a 18m (2X18M)",
+      "place": "FRONTIGNAN",
+      "discipline": "18m",
+      "category": "S2FCO",
+      "departure": 1,
+      "series": [
+        265,
+        263
+      ],
+      "score": 528,
+      "rank": 2,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134126_20261128_77204.pdf"
+    },
+    {
+      "id": "fe67cc86b3c229168b2d75c7",
+      "licence": "1034590Q",
+      "name": "Francois Pujo",
+      "date": "2026-11-28",
+      "competition": "TIR EN SALLE 2X18M SELECTIF FRANCE - Tir a 18m (2X18M)",
+      "place": "FRONTIGNAN",
+      "discipline": "18m",
+      "category": "S3HBB",
+      "departure": 3,
+      "series": [
+        227,
+        248
+      ],
+      "score": 475,
+      "rank": null,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134126_20261128_77204.pdf"
+    },
+    {
+      "id": "74c4596713eee68d80ba33bf",
+      "licence": "1034590Q",
+      "name": "Francois Pujo",
+      "date": "2026-11-28",
+      "competition": "TIR EN SALLE 2X18M SELECTIF FRANCE - Tir a 18m (2X18M)",
+      "place": "FRONTIGNAN",
+      "discipline": "18m",
+      "category": "S3HBB",
+      "departure": 2,
+      "series": [
+        246,
+        232
+      ],
+      "score": 478,
+      "rank": null,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134126_20261128_77204.pdf"
+    },
+    {
+      "id": "0dc9904b9efe0765ac99042b",
+      "licence": "1034590Q",
+      "name": "Francois Pujo",
+      "date": "2026-11-28",
+      "competition": "TIR EN SALLE 2X18M SELECTIF FRANCE - Tir a 18m (2X18M)",
+      "place": "FRONTIGNAN",
+      "discipline": "18m",
+      "category": "S3HBB",
+      "departure": 1,
+      "series": [
+        222,
+        247
+      ],
+      "score": 469,
+      "rank": 3,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134126_20261128_77204.pdf"
+    },
+    {
+      "id": "68b9e7080357186e56c1b3ae",
+      "licence": "1022936K",
+      "name": "Severine Fernandez",
+      "date": "2026-11-28",
+      "competition": "TIR EN SALLE 2X18M SELECTIF FRANCE - Tir a 18m (2X18M)",
+      "place": "FRONTIGNAN",
+      "discipline": "18m",
+      "category": "S2FBB",
+      "departure": 3,
+      "series": [
+        234,
+        225
+      ],
+      "score": 459,
+      "rank": null,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134126_20261128_77204.pdf"
+    },
+    {
+      "id": "560f47d78d5e98ab35ef1121",
+      "licence": "1022936K",
+      "name": "Severine Fernandez",
+      "date": "2026-11-28",
+      "competition": "TIR EN SALLE 2X18M SELECTIF FRANCE - Tir a 18m (2X18M)",
+      "place": "FRONTIGNAN",
+      "discipline": "18m",
+      "category": "S2FBB",
+      "departure": 2,
+      "series": [
+        232,
+        231
+      ],
+      "score": 463,
+      "rank": null,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134126_20261128_77204.pdf"
+    },
+    {
+      "id": "8b145740c016ce8c37af4660",
+      "licence": "1022936K",
+      "name": "Severine Fernandez",
+      "date": "2026-11-28",
+      "competition": "TIR EN SALLE 2X18M SELECTIF FRANCE - Tir a 18m (2X18M)",
+      "place": "FRONTIGNAN",
+      "discipline": "18m",
+      "category": "S2FBB",
+      "departure": 1,
+      "series": [
+        210,
+        213
+      ],
+      "score": 423,
+      "rank": 2,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134126_20261128_77204.pdf"
+    },
+    {
+      "id": "0a43501d0ffb02484eae1a7c",
+      "licence": "0969845E",
+      "name": "Eric Benard",
+      "date": "2026-11-28",
+      "competition": "TIR EN SALLE 2X18M SELECTIF FRANCE - Tir a 18m (2X18M)",
+      "place": "FRONTIGNAN",
+      "discipline": "18m",
+      "category": "S3HBB",
+      "departure": 2,
+      "series": [
+        226,
+        218
+      ],
+      "score": 444,
+      "rank": null,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134126_20261128_77204.pdf"
+    },
+    {
+      "id": "c94b2fdbb3faa1e3f4aebf1a",
+      "licence": "0969845E",
+      "name": "Eric Benard",
+      "date": "2026-11-28",
+      "competition": "TIR EN SALLE 2X18M SELECTIF FRANCE - Tir a 18m (2X18M)",
+      "place": "FRONTIGNAN",
+      "discipline": "18m",
+      "category": "S3HBB",
+      "departure": 1,
+      "series": [
+        235,
+        238
+      ],
+      "score": 473,
+      "rank": 2,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134126_20261128_77204.pdf"
+    },
+    {
+      "id": "5b22c98b10eafdf7d5d0da3e",
+      "licence": "0969843C",
+      "name": "Anne Barbara Benard",
+      "date": "2026-11-28",
+      "competition": "TIR EN SALLE 2X18M SELECTIF FRANCE - Tir a 18m (2X18M)",
+      "place": "FRONTIGNAN",
+      "discipline": "18m",
+      "category": "S3FBB",
+      "departure": 2,
+      "series": [
+        238,
+        258
+      ],
+      "score": 496,
+      "rank": null,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134126_20261128_77204.pdf"
+    },
+    {
+      "id": "104e2cc7795c0a1ca88cda5c",
+      "licence": "0969843C",
+      "name": "Anne Barbara Benard",
+      "date": "2026-11-28",
+      "competition": "TIR EN SALLE 2X18M SELECTIF FRANCE - Tir a 18m (2X18M)",
+      "place": "FRONTIGNAN",
+      "discipline": "18m",
+      "category": "S3FBB",
+      "departure": 1,
+      "series": [
+        251,
+        250
+      ],
+      "score": 501,
+      "rank": 1,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134126_20261128_77204.pdf"
+    },
+    {
+      "id": "8af0ddf410dedd0977e99c3a",
+      "licence": "0671231Z",
+      "name": "Christel Puig",
+      "date": "2026-11-28",
+      "competition": "TIR EN SALLE 2X18M SELECTIF FRANCE - Tir a 18m (2X18M)",
+      "place": "FRONTIGNAN",
+      "discipline": "18m",
+      "category": "S3HBB",
+      "departure": 3,
+      "series": [
+        255,
+        262
+      ],
+      "score": 517,
+      "rank": null,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134126_20261128_77204.pdf"
+    },
+    {
+      "id": "bd140a83610f3393f02cc751",
+      "licence": "0671231Z",
+      "name": "Christel Puig",
+      "date": "2026-11-28",
+      "competition": "TIR EN SALLE 2X18M SELECTIF FRANCE - Tir a 18m (2X18M)",
+      "place": "FRONTIGNAN",
+      "discipline": "18m",
+      "category": "S3HBB",
+      "departure": 2,
+      "series": [
+        259,
+        264
+      ],
+      "score": 523,
+      "rank": null,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134126_20261128_77204.pdf"
+    },
+    {
+      "id": "d6491d92ab5ae31c5fbd20f6",
+      "licence": "0671231Z",
+      "name": "Christel Puig",
+      "date": "2026-11-28",
+      "competition": "TIR EN SALLE 2X18M SELECTIF FRANCE - Tir a 18m (2X18M)",
+      "place": "FRONTIGNAN",
+      "discipline": "18m",
+      "category": "S3HBB",
+      "departure": 1,
+      "series": [
+        255,
+        263
+      ],
+      "score": 518,
+      "rank": 1,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134126_20261128_77204.pdf"
+    },
+    {
+      "id": "69e2a6bd2b57bca1e02cc4f6",
+      "licence": "0016116T",
+      "name": "Lou Anne Mogenot",
+      "date": "2026-11-28",
+      "competition": "TIR EN SALLE 2X18M SELECTIF FRANCE - Tir a 18m (2X18M)",
+      "place": "FRONTIGNAN",
+      "discipline": "18m",
+      "category": "U18FCL",
+      "departure": 1,
+      "series": [
+        265,
+        270
+      ],
+      "score": 535,
+      "rank": 1,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134126_20261128_77204.pdf"
+    },
+    {
+      "id": "f27b53f81525ea9521e1bee9",
+      "licence": "0015250B",
+      "name": "Loic Dupuy",
+      "date": "2026-11-28",
+      "competition": "TIR EN SALLE 2X18M SELECTIF FRANCE - Tir a 18m (2X18M)",
+      "place": "FRONTIGNAN",
+      "discipline": "18m",
+      "category": "S2HCL",
+      "departure": 1,
+      "series": [
+        251,
+        244
+      ],
+      "score": 495,
+      "rank": 9,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134126_20261128_77204.pdf"
+    },
     {
       "id": "69037cc2ea33fac346b17870",
       "licence": "1051723P",
