@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updated_at": "2026-11-29T20:54:57+00:00",
+  "updated_at": "2026-11-30T09:00:38+00:00",
   "source": "FFTA competitions calendar",
   "departments": [
     "11",
@@ -22,8 +22,8 @@
     "taen"
   ],
   "range": {
-    "start": "2026-10-30",
-    "end": "2027-11-29"
+    "start": "2026-10-31",
+    "end": "2027-11-30"
   },
   "competitions": [
     {
@@ -426,9 +426,9 @@
       "city": "",
       "club": "(MURET)",
       "department": "31",
-      "detail_url": "https://www.ffta.fr/epreuve/27077",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27077",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/1118a775320a43.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27077",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27077",
       "status": ""
     },
     {
@@ -456,9 +456,9 @@
       "city": "",
       "club": "(TOULOUSE)",
       "department": "31",
-      "detail_url": "https://www.ffta.fr/epreuve/28242",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/28242",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/28242",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/28242",
       "status": ""
     },
     {
@@ -501,9 +501,9 @@
       "city": "",
       "club": "(LOMBEZ)",
       "department": "32",
-      "detail_url": "https://www.ffta.fr/epreuve/27085",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27085",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111a92637cce13.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27085",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27085",
       "status": ""
     },
     {
@@ -516,9 +516,9 @@
       "city": "",
       "club": "(PERPIGNAN)",
       "department": "66",
-      "detail_url": "https://www.ffta.fr/epreuve/27083",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27083",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111bcc5488aeb7.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27083",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27083",
       "status": ""
     },
     {
@@ -531,9 +531,9 @@
       "city": "",
       "club": "(AVIGNON)",
       "department": "84",
-      "detail_url": "https://www.ffta.fr/epreuve/26680",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26680",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111e9654e02494.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/26680",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26680",
       "status": ""
     },
     {
@@ -546,9 +546,9 @@
       "city": "",
       "club": "(CARCASSONNE)",
       "department": "11",
-      "detail_url": "https://www.ffta.fr/epreuve/27088",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27088",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111fa6d2fdb3bc.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27088",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27088",
       "status": ""
     },
     {
@@ -561,9 +561,9 @@
       "city": "",
       "club": "(LAUDUN L ARDOISE)",
       "department": "30",
-      "detail_url": "https://www.ffta.fr/epreuve/27092",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27092",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111ba924243fd.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27092",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27092",
       "status": "cancelled"
     },
     {
@@ -576,9 +576,9 @@
       "city": "",
       "club": "(MONTPELLIER)",
       "department": "34",
-      "detail_url": "https://www.ffta.fr/epreuve/27090",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27090",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111d1ef3df5b60.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27090",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27090",
       "status": ""
     },
     {
@@ -606,9 +606,9 @@
       "city": "",
       "club": "(NIMES)",
       "department": "30",
-      "detail_url": "https://www.ffta.fr/epreuve/27093",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27093",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27093",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27093",
       "status": ""
     },
     {
@@ -621,9 +621,9 @@
       "city": "",
       "club": "(LEGUEVIN)",
       "department": "31",
-      "detail_url": "https://www.ffta.fr/epreuve/27439",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27439",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111ca6e11049dc.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27439",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27439",
       "status": ""
     },
     {
@@ -636,9 +636,9 @@
       "city": "",
       "club": "(BEZIERS)",
       "department": "34",
-      "detail_url": "https://www.ffta.fr/epreuve/27098",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27098",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111d8fc36cf055.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27098",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27098",
       "status": ""
     },
     {
@@ -651,9 +651,9 @@
       "city": "",
       "club": "(MORIERES LES AVIGNON)",
       "department": "84",
-      "detail_url": "https://www.ffta.fr/epreuve/26689",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26689",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/26689",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26689",
       "status": ""
     },
     {
@@ -726,9 +726,9 @@
       "city": "",
       "club": "(VEDENE)",
       "department": "84",
-      "detail_url": "https://www.ffta.fr/epreuve/26690",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26690",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111ec541beb8a6.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/26690",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26690",
       "status": ""
     },
     {
@@ -756,9 +756,9 @@
       "city": "",
       "club": "(MIRAMAS)",
       "department": "13",
-      "detail_url": "https://www.ffta.fr/epreuve/26695",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26695",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111ebcd27d1934.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/26695",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26695",
       "status": ""
     },
     {
@@ -831,9 +831,9 @@
       "city": "",
       "club": "(CAVAILLON)",
       "department": "84",
-      "detail_url": "https://www.ffta.fr/epreuve/26692",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26692",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/26692",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26692",
       "status": ""
     },
     {
@@ -1026,9 +1026,9 @@
       "city": "",
       "club": "(LUNEL)",
       "department": "34",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27122",
+      "detail_url": "https://www.ffta.fr/epreuve/27122",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27122",
+      "source_url": "https://www.ffta.fr/epreuve/27122",
       "status": ""
     },
     {
@@ -1176,9 +1176,9 @@
       "city": "",
       "club": "(AUCH)",
       "department": "34",
-      "detail_url": "https://www.ffta.fr/epreuve/27144",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27144",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27144",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27144",
       "status": ""
     },
     {
@@ -1191,9 +1191,9 @@
       "city": "",
       "club": "(DRAGUIGNAN)",
       "department": "84",
-      "detail_url": "https://www.ffta.fr/epreuve/26715",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26715",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/26715",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26715",
       "status": ""
     },
     {
@@ -1206,9 +1206,9 @@
       "city": "",
       "club": "(DRAGUIGNAN)",
       "department": "84",
-      "detail_url": "https://www.ffta.fr/epreuve/26716",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26716",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/26716",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26716",
       "status": ""
     },
     {
@@ -1236,9 +1236,9 @@
       "city": "",
       "club": "(MORNAS)",
       "department": "84",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/26718",
+      "detail_url": "https://www.ffta.fr/epreuve/26718",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/26718",
+      "source_url": "https://www.ffta.fr/epreuve/26718",
       "status": ""
     },
     {
@@ -1251,9 +1251,9 @@
       "city": "",
       "club": "(LUNEL)",
       "department": "34",
-      "detail_url": "https://www.ffta.fr/epreuve/27149",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27149",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27149",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27149",
       "status": ""
     },
     {
