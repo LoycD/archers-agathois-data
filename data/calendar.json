@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updated_at": "2026-12-01T03:12:30+00:00",
+  "updated_at": "2026-12-02T03:36:02+00:00",
   "source": "FFTA competitions calendar",
   "departments": [
     "11",
@@ -22,55 +22,10 @@
     "taen"
   ],
   "range": {
-    "start": "2026-11-01",
-    "end": "2027-12-01"
+    "start": "2026-11-02",
+    "end": "2027-12-02"
   },
   "competitions": [
-    {
-      "ffta_id": "27048",
-      "title": "TIR A 18M - MONTPELLIER a MONTPELLIER",
-      "discipline": "18m",
-      "discipline_label": "TIR A 18M - MONTPELLIER a MONTPELLIER",
-      "start_date": "2026-11-01",
-      "end_date": "2026-11-01",
-      "city": "",
-      "club": "(MONTPELLIER)",
-      "department": "34",
-      "detail_url": "https://www.ffta.fr/epreuve/27048",
-      "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/11155ef29cc03b.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27048",
-      "status": ""
-    },
-    {
-      "ffta_id": "27047",
-      "title": "SELECTIF SALLE TIR A 18 METRES a PERPIGNAN",
-      "discipline": "18m",
-      "discipline_label": "Tir a 18m",
-      "start_date": "2026-11-01",
-      "end_date": "2026-11-01",
-      "city": "",
-      "club": "(PERPIGNAN)",
-      "department": "66",
-      "detail_url": "https://www.ffta.fr/epreuve/27047",
-      "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/1113fb82a5c88f.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27047",
-      "status": ""
-    },
-    {
-      "ffta_id": "26655",
-      "title": "NATURE YELLOH VILLAGE a VEDENE",
-      "discipline": "nature",
-      "discipline_label": "Tir nature",
-      "start_date": "2026-11-01",
-      "end_date": "2026-11-01",
-      "city": "",
-      "club": "(VEDENE)",
-      "department": "84",
-      "detail_url": "https://www.ffta.fr/epreuve/26655",
-      "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/110fdc45dd82ca.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/26655",
-      "status": ""
-    },
     {
       "ffta_id": "26658",
       "title": "TIR 18M a CHATEAURENARD",
@@ -411,9 +366,9 @@
       "city": "",
       "club": "(TOULOUSE)",
       "department": "31",
-      "detail_url": "https://www.ffta.fr/epreuve/28242",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/28242",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/28242",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/28242",
       "status": ""
     },
     {
@@ -546,9 +501,9 @@
       "city": "",
       "club": "(ST MARTIN DE CRAU)",
       "department": "13",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/26683",
+      "detail_url": "https://www.ffta.fr/epreuve/26683",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/26683",
+      "source_url": "https://www.ffta.fr/epreuve/26683",
       "status": ""
     },
     {
@@ -606,9 +561,9 @@
       "city": "",
       "club": "(MORIERES LES AVIGNON)",
       "department": "84",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/26689",
+      "detail_url": "https://www.ffta.fr/epreuve/26689",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/26689",
+      "source_url": "https://www.ffta.fr/epreuve/26689",
       "status": ""
     },
     {
@@ -681,9 +636,9 @@
       "city": "",
       "club": "(VEDENE)",
       "department": "84",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/26690",
+      "detail_url": "https://www.ffta.fr/epreuve/26690",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111ec541beb8a6.pdf",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/26690",
+      "source_url": "https://www.ffta.fr/epreuve/26690",
       "status": ""
     },
     {
@@ -711,9 +666,9 @@
       "city": "",
       "club": "(MIRAMAS)",
       "department": "13",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/26695",
+      "detail_url": "https://www.ffta.fr/epreuve/26695",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111ebcd27d1934.pdf",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/26695",
+      "source_url": "https://www.ffta.fr/epreuve/26695",
       "status": ""
     },
     {
@@ -786,9 +741,9 @@
       "city": "",
       "club": "(CAVAILLON)",
       "department": "84",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/26692",
+      "detail_url": "https://www.ffta.fr/epreuve/26692",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/26692",
+      "source_url": "https://www.ffta.fr/epreuve/26692",
       "status": ""
     },
     {
