@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updated_at": "2026-12-02T03:36:02+00:00",
+  "updated_at": "2026-12-03T08:17:16+00:00",
   "source": "FFTA competitions calendar",
   "departments": [
     "11",
@@ -22,8 +22,8 @@
     "taen"
   ],
   "range": {
-    "start": "2026-11-02",
-    "end": "2027-12-02"
+    "start": "2026-11-03",
+    "end": "2027-12-03"
   },
   "competitions": [
     {
@@ -366,9 +366,9 @@
       "city": "",
       "club": "(TOULOUSE)",
       "department": "31",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/28242",
+      "detail_url": "https://www.ffta.fr/epreuve/28242",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/28242",
+      "source_url": "https://www.ffta.fr/epreuve/28242",
       "status": ""
     },
     {
