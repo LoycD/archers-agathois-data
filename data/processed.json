@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated_at": "2026-12-03T07:41:18+00:00",
+  "updated_at": "2026-12-04T08:00:43+00:00",
   "processed_urls": [
     "https://extranet.ffta.fr/pdfresultats/2025/3_0000000_20250929_72260.pdf",
     "https://extranet.ffta.fr/pdfresultats/2025/3_0126072_20251019_74502.pdf",
@@ -1864,6 +1864,8 @@
     "https://extranet.ffta.fr/pdfresultats/2026/S_0000000_20261030_79819.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/S_0000000_20261108_81469.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/S_0000000_20261120_79820.pdf",
+    "https://extranet.ffta.fr/pdfresultats/2026/S_0000000_20261121_81612.pdf",
+    "https://extranet.ffta.fr/pdfresultats/2026/S_0000000_20261128_81613.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/S_0101005_20260131_74024.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/S_0101007_20261128_78645.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/S_0101010_20261115_78211.pdf",
@@ -2503,6 +2505,7 @@
     "https://extranet.ffta.fr/pdfresultats/2026/S_1130056_20261017_77212.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/S_1130232_20260110_72684.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/S_1130232_20260110_72685.pdf",
+    "https://extranet.ffta.fr/pdfresultats/2026/S_1131000_20261203_80229.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/S_1131072_20260125_72822.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/S_1131072_20261121_78167.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/S_1131073_20260110_74431.pdf",
@@ -2724,6 +2727,7 @@
     "https://extranet.ffta.fr/pdfresultats/2026/T_0000000_20260927_80335.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/T_0000000_20261003_74815.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/T_0000000_20261031_80373.pdf",
+    "https://extranet.ffta.fr/pdfresultats/2026/T_0000000_20261115_81611.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/T_0000001_20260209_76724.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/T_0000001_20260212_76725.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/T_0000001_20260314_76942.pdf",
