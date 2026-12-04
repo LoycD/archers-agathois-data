@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updated_at": "2026-12-03T08:17:16+00:00",
+  "updated_at": "2026-12-04T08:10:16+00:00",
   "source": "FFTA competitions calendar",
   "departments": [
     "11",
@@ -22,8 +22,8 @@
     "taen"
   ],
   "range": {
-    "start": "2026-11-03",
-    "end": "2027-12-03"
+    "start": "2026-11-04",
+    "end": "2027-12-04"
   },
   "competitions": [
     {
@@ -411,9 +411,9 @@
       "city": "",
       "club": "(LOMBEZ)",
       "department": "32",
-      "detail_url": "https://www.ffta.fr/epreuve/27085",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27085",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111a92637cce13.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27085",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27085",
       "status": ""
     },
     {
@@ -426,9 +426,9 @@
       "city": "",
       "club": "(PERPIGNAN)",
       "department": "66",
-      "detail_url": "https://www.ffta.fr/epreuve/27083",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27083",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111bcc5488aeb7.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27083",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27083",
       "status": ""
     },
     {
@@ -501,9 +501,9 @@
       "city": "",
       "club": "(ST MARTIN DE CRAU)",
       "department": "13",
-      "detail_url": "https://www.ffta.fr/epreuve/26683",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26683",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/26683",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26683",
       "status": ""
     },
     {
@@ -516,9 +516,9 @@
       "city": "",
       "club": "(NIMES)",
       "department": "30",
-      "detail_url": "https://www.ffta.fr/epreuve/27093",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27093",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27093",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27093",
       "status": ""
     },
     {
