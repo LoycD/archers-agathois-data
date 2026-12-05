@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updated_at": "2026-12-04T21:13:00+00:00",
+  "updated_at": "2026-12-05T08:27:56+00:00",
   "source": "FFTA competitions calendar",
   "departments": [
     "11",
@@ -22,8 +22,8 @@
     "taen"
   ],
   "range": {
-    "start": "2026-11-04",
-    "end": "2027-12-04"
+    "start": "2026-11-05",
+    "end": "2027-12-05"
   },
   "competitions": [
     {
@@ -651,9 +651,9 @@
       "city": "",
       "club": "(LE MONASTERE)",
       "department": "12",
-      "detail_url": "https://www.ffta.fr/epreuve/27626",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27626",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111bc3442b951e.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27626",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27626",
       "status": ""
     },
     {
@@ -756,9 +756,9 @@
       "city": "",
       "club": "(CARCASSONNE)",
       "department": "11",
-      "detail_url": "https://www.ffta.fr/epreuve/27117",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27117",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111fa7058f5847.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27117",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27117",
       "status": ""
     },
     {
@@ -771,9 +771,9 @@
       "city": "",
       "club": "(ST GENIES DE MALGOIRES)",
       "department": "30",
-      "detail_url": "https://www.ffta.fr/epreuve/27113",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27113",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27113",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27113",
       "status": ""
     },
     {
@@ -786,9 +786,9 @@
       "city": "",
       "club": "(TOULOUSE)",
       "department": "31",
-      "detail_url": "https://www.ffta.fr/epreuve/27112",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27112",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111ef4b176c631.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27112",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27112",
       "status": ""
     },
     {
@@ -801,9 +801,9 @@
       "city": "",
       "club": "(AUCH)",
       "department": "32",
-      "detail_url": "https://www.ffta.fr/epreuve/27114",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27114",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27114",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27114",
       "status": ""
     },
     {
@@ -816,9 +816,9 @@
       "city": "",
       "club": "(PEROLS)",
       "department": "34",
-      "detail_url": "https://www.ffta.fr/epreuve/27115",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27115",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27115",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27115",
       "status": ""
     },
     {
@@ -831,9 +831,9 @@
       "city": "",
       "club": "ARC CLUB DE NIMES",
       "department": "30",
-      "detail_url": "https://www.ffta.fr/epreuve/27691",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27691",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27691",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27691",
       "status": ""
     },
     {
@@ -1176,9 +1176,9 @@
       "city": "",
       "club": "(ANDUZE)",
       "department": "30",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27152",
+      "detail_url": "https://www.ffta.fr/epreuve/27152",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27152",
+      "source_url": "https://www.ffta.fr/epreuve/27152",
       "status": ""
     },
     {
