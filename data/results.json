@@ -1,9 +1,256 @@
 {
   "version": 4,
-  "updated_at": "2026-12-06T07:44:27+00:00",
+  "updated_at": "2026-12-06T20:40:34+00:00",
   "source": "FFTA official competition result PDFs",
   "parser": "multi-discipline-v4.1-tae-sections",
   "results": [
+    {
+      "id": "372834f12c7b0cd17765f53d",
+      "licence": "1034590Q",
+      "name": "Francois Pujo",
+      "date": "2026-12-06",
+      "competition": "TIR A 18M - MONTPELLIER - Tir a 18m (2X18M)",
+      "place": "MONTPELLIER",
+      "discipline": "18m",
+      "category": "S3HBB",
+      "departure": 2,
+      "series": [
+        237,
+        225
+      ],
+      "score": 462,
+      "rank": null,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134139_20261206_78594.pdf"
+    },
+    {
+      "id": "eb0eeb723660962a83880f4f",
+      "licence": "1034590Q",
+      "name": "Francois Pujo",
+      "date": "2026-12-06",
+      "competition": "TIR A 18M - MONTPELLIER - Tir a 18m (2X18M)",
+      "place": "MONTPELLIER",
+      "discipline": "18m",
+      "category": "S3HBB",
+      "departure": 1,
+      "series": [
+        219,
+        231
+      ],
+      "score": 450,
+      "rank": 4,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134139_20261206_78594.pdf"
+    },
+    {
+      "id": "662add8349f06e3e959ad58c",
+      "licence": "1026243P",
+      "name": "Caroline Prian",
+      "date": "2026-12-06",
+      "competition": "TIR A 18M - MONTPELLIER - Tir a 18m (2X18M)",
+      "place": "MONTPELLIER",
+      "discipline": "18m",
+      "category": "S2FCO",
+      "departure": 1,
+      "series": [
+        219,
+        227
+      ],
+      "score": 446,
+      "rank": 1,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134139_20261206_78594.pdf"
+    },
+    {
+      "id": "84fac4c53d04cc01c9efe266",
+      "licence": "1022936K",
+      "name": "Severine Fernandez",
+      "date": "2026-12-06",
+      "competition": "TIR A 18M - MONTPELLIER - Tir a 18m (2X18M)",
+      "place": "MONTPELLIER",
+      "discipline": "18m",
+      "category": "S2FBB",
+      "departure": 2,
+      "series": [
+        233,
+        222
+      ],
+      "score": 455,
+      "rank": null,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134139_20261206_78594.pdf"
+    },
+    {
+      "id": "00f4a0625bb69cc69d03aca3",
+      "licence": "1022936K",
+      "name": "Severine Fernandez",
+      "date": "2026-12-06",
+      "competition": "TIR A 18M - MONTPELLIER - Tir a 18m (2X18M)",
+      "place": "MONTPELLIER",
+      "discipline": "18m",
+      "category": "S2FBB",
+      "departure": 1,
+      "series": [
+        173,
+        188
+      ],
+      "score": 361,
+      "rank": 4,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134139_20261206_78594.pdf"
+    },
+    {
+      "id": "fb7d8e10a094fffdf4349f48",
+      "licence": "0969845E",
+      "name": "Eric Benard",
+      "date": "2026-12-06",
+      "competition": "TIR A 18M - MONTPELLIER - Tir a 18m (2X18M)",
+      "place": "MONTPELLIER",
+      "discipline": "18m",
+      "category": "S3HBB",
+      "departure": 2,
+      "series": [
+        227,
+        226
+      ],
+      "score": 453,
+      "rank": null,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134139_20261206_78594.pdf"
+    },
+    {
+      "id": "b4ebd8d2aa2e811c0c332731",
+      "licence": "0969845E",
+      "name": "Eric Benard",
+      "date": "2026-12-06",
+      "competition": "TIR A 18M - MONTPELLIER - Tir a 18m (2X18M)",
+      "place": "MONTPELLIER",
+      "discipline": "18m",
+      "category": "S3HBB",
+      "departure": 1,
+      "series": [
+        228,
+        225
+      ],
+      "score": 453,
+      "rank": 3,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134139_20261206_78594.pdf"
+    },
+    {
+      "id": "788930987f16d4d8423daf89",
+      "licence": "0969843C",
+      "name": "Anne Barbara Benard",
+      "date": "2026-12-06",
+      "competition": "TIR A 18M - MONTPELLIER - Tir a 18m (2X18M)",
+      "place": "MONTPELLIER",
+      "discipline": "18m",
+      "category": "S3FBB",
+      "departure": 2,
+      "series": [
+        252,
+        251
+      ],
+      "score": 503,
+      "rank": null,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134139_20261206_78594.pdf"
+    },
+    {
+      "id": "4ed5edec8ca1867c3874ee32",
+      "licence": "0969843C",
+      "name": "Anne Barbara Benard",
+      "date": "2026-12-06",
+      "competition": "TIR A 18M - MONTPELLIER - Tir a 18m (2X18M)",
+      "place": "MONTPELLIER",
+      "discipline": "18m",
+      "category": "S3FBB",
+      "departure": 1,
+      "series": [
+        255,
+        251
+      ],
+      "score": 506,
+      "rank": 1,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134139_20261206_78594.pdf"
+    },
+    {
+      "id": "e57f204ceaf67b6df063dbac",
+      "licence": "0671231Z",
+      "name": "Christel Puig",
+      "date": "2026-12-06",
+      "competition": "TIR A 18M - MONTPELLIER - Tir a 18m (2X18M)",
+      "place": "MONTPELLIER",
+      "discipline": "18m",
+      "category": "S3HBB",
+      "departure": 2,
+      "series": [
+        244,
+        243
+      ],
+      "score": 487,
+      "rank": null,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134139_20261206_78594.pdf"
+    },
+    {
+      "id": "9eee384aefe5dda0e1f0e876",
+      "licence": "0671231Z",
+      "name": "Christel Puig",
+      "date": "2026-12-06",
+      "competition": "TIR A 18M - MONTPELLIER - Tir a 18m (2X18M)",
+      "place": "MONTPELLIER",
+      "discipline": "18m",
+      "category": "S3HBB",
+      "departure": 1,
+      "series": [
+        258,
+        224
+      ],
+      "score": 482,
+      "rank": 2,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134139_20261206_78594.pdf"
+    },
+    {
+      "id": "93f3885e551eb18162e65bca",
+      "licence": "0319272K",
+      "name": "Laurent Zdyb",
+      "date": "2026-12-06",
+      "competition": "TIR A 18M - MONTPELLIER - Tir a 18m (2X18M)",
+      "place": "MONTPELLIER",
+      "discipline": "18m",
+      "category": "S2HCO",
+      "departure": 1,
+      "series": [
+        281,
+        282
+      ],
+      "score": 563,
+      "rank": 2,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134139_20261206_78594.pdf"
+    },
+    {
+      "id": "4b5d59e1478d134d116a13f3",
+      "licence": "0016116T",
+      "name": "Lou Anne Mogenot",
+      "date": "2026-12-06",
+      "competition": "TIR A 18M - MONTPELLIER - Tir a 18m (2X18M)",
+      "place": "MONTPELLIER",
+      "discipline": "18m",
+      "category": "U18FCL",
+      "departure": 1,
+      "series": [
+        258,
+        252
+      ],
+      "score": 510,
+      "rank": 2,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134139_20261206_78594.pdf"
+    },
     {
       "id": "6abec1beb1a0f57eb8bda7a3",
       "licence": "1051723P",
