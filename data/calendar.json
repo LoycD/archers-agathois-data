@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updated_at": "2026-12-05T20:55:51+00:00",
+  "updated_at": "2026-12-06T08:12:23+00:00",
   "source": "FFTA competitions calendar",
   "departments": [
     "11",
@@ -22,8 +22,8 @@
     "taen"
   ],
   "range": {
-    "start": "2026-11-05",
-    "end": "2027-12-05"
+    "start": "2026-11-06",
+    "end": "2027-12-06"
   },
   "competitions": [
     {
@@ -456,9 +456,9 @@
       "city": "",
       "club": "(CARCASSONNE)",
       "department": "11",
-      "detail_url": "https://www.ffta.fr/epreuve/27088",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27088",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111fa6d2fdb3bc.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27088",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27088",
       "status": ""
     },
     {
@@ -471,9 +471,9 @@
       "city": "",
       "club": "(LAUDUN L ARDOISE)",
       "department": "30",
-      "detail_url": "https://www.ffta.fr/epreuve/27092",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27092",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111ba924243fd.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27092",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27092",
       "status": "cancelled"
     },
     {
@@ -546,9 +546,9 @@
       "city": "",
       "club": "(BEZIERS)",
       "department": "34",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27098",
+      "detail_url": "https://www.ffta.fr/epreuve/27098",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111d8fc36cf055.pdf",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27098",
+      "source_url": "https://www.ffta.fr/epreuve/27098",
       "status": ""
     },
     {
@@ -666,9 +666,9 @@
       "city": "",
       "club": "(MIRAMAS)",
       "department": "13",
-      "detail_url": "https://www.ffta.fr/epreuve/26695",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26695",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111ebcd27d1934.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/26695",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26695",
       "status": ""
     },
     {
@@ -711,9 +711,9 @@
       "city": "",
       "club": "(BESSAN)",
       "department": "34",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27108",
+      "detail_url": "https://www.ffta.fr/epreuve/27108",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111fe5c5743a47.pdf",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27108",
+      "source_url": "https://www.ffta.fr/epreuve/27108",
       "status": ""
     },
     {
