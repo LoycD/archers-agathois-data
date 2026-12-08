@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updated_at": "2026-12-08T02:36:22+00:00",
+  "updated_at": "2026-12-08T19:05:46+00:00",
   "source": "FFTA competitions calendar",
   "departments": [
     "11",
@@ -711,9 +711,9 @@
       "city": "",
       "club": "(ST GENIES DE MALGOIRES)",
       "department": "30",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27113",
+      "detail_url": "https://www.ffta.fr/epreuve/27113",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27113",
+      "source_url": "https://www.ffta.fr/epreuve/27113",
       "status": ""
     },
     {
@@ -741,9 +741,9 @@
       "city": "",
       "club": "(AUCH)",
       "department": "32",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27114",
+      "detail_url": "https://www.ffta.fr/epreuve/27114",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27114",
+      "source_url": "https://www.ffta.fr/epreuve/27114",
       "status": ""
     },
     {
@@ -1071,9 +1071,9 @@
       "city": "",
       "club": "(PUJAUT)",
       "department": "30",
-      "detail_url": "https://www.ffta.fr/epreuve/27948",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27948",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27948",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27948",
       "status": ""
     },
     {
@@ -1086,9 +1086,9 @@
       "city": "",
       "club": "(MORNAS)",
       "department": "84",
-      "detail_url": "https://www.ffta.fr/epreuve/26718",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26718",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/26718",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26718",
       "status": ""
     },
     {
@@ -1116,9 +1116,9 @@
       "city": "",
       "club": "(ANDUZE)",
       "department": "30",
-      "detail_url": "https://www.ffta.fr/epreuve/27152",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27152",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27152",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27152",
       "status": ""
     },
     {
@@ -1131,9 +1131,9 @@
       "city": "",
       "club": "(ANDUZE)",
       "department": "30",
-      "detail_url": "https://www.ffta.fr/epreuve/27154",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27154",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27154",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27154",
       "status": ""
     }
   ]
