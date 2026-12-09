@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updated_at": "2026-12-08T19:05:46+00:00",
+  "updated_at": "2026-12-09T12:00:05+00:00",
   "source": "FFTA competitions calendar",
   "departments": [
     "11",
@@ -22,55 +22,10 @@
     "taen"
   ],
   "range": {
-    "start": "2026-11-08",
-    "end": "2027-12-08"
+    "start": "2026-11-09",
+    "end": "2027-12-09"
   },
   "competitions": [
-    {
-      "ffta_id": "27056",
-      "title": "ACM-NATURE a MONTFERRAND",
-      "discipline": "nature",
-      "discipline_label": "Tir nature",
-      "start_date": "2026-11-08",
-      "end_date": "2026-11-08",
-      "city": "",
-      "club": "(MONTFERRAND)",
-      "department": "11",
-      "detail_url": "https://www.ffta.fr/epreuve/27056",
-      "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/11178c6514a8e6.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27056",
-      "status": ""
-    },
-    {
-      "ffta_id": "27057",
-      "title": "CONCOURS SALLE 2 X 18 M a CARCASSONNE",
-      "discipline": "18m",
-      "discipline_label": "Tir a 18m",
-      "start_date": "2026-11-08",
-      "end_date": "2026-11-08",
-      "city": "",
-      "club": "(CARCASSONNE)",
-      "department": "11",
-      "detail_url": "https://www.ffta.fr/epreuve/27057",
-      "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/11173f118647fa.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27057",
-      "status": ""
-    },
-    {
-      "ffta_id": "27058",
-      "title": "18M SAINTE MARIE 66 a SAINTE MARIE",
-      "discipline": "18m",
-      "discipline_label": "Tir a 18m",
-      "start_date": "2026-11-08",
-      "end_date": "2026-11-08",
-      "city": "",
-      "club": "(VINCA)",
-      "department": "66",
-      "detail_url": "https://www.ffta.fr/epreuve/27058",
-      "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/11176eb4b5fc42.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27058",
-      "status": ""
-    },
     {
       "ffta_id": "27060",
       "title": "2X18 M CONDOM a CONDOM",
@@ -726,9 +681,9 @@
       "city": "",
       "club": "(TOULOUSE)",
       "department": "31",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27112",
+      "detail_url": "https://www.ffta.fr/epreuve/27112",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111ef4b176c631.pdf",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27112",
+      "source_url": "https://www.ffta.fr/epreuve/27112",
       "status": ""
     },
     {
@@ -831,9 +786,9 @@
       "city": "",
       "club": "(ISTRES)",
       "department": "13",
-      "detail_url": "https://www.ffta.fr/epreuve/26704",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26704",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/1121b7d55a277.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/26704",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26704",
       "status": ""
     },
     {
@@ -846,9 +801,9 @@
       "city": "",
       "club": "(BEAUCAIRE)",
       "department": "30",
-      "detail_url": "https://www.ffta.fr/epreuve/27131",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27131",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/11222314d2452.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27131",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27131",
       "status": ""
     },
     {
@@ -861,9 +816,9 @@
       "city": "",
       "club": "(L UNION)",
       "department": "31",
-      "detail_url": "https://www.ffta.fr/epreuve/27124",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27124",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27124",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27124",
       "status": ""
     },
     {
@@ -876,9 +831,9 @@
       "city": "",
       "club": "(LUNEL)",
       "department": "34",
-      "detail_url": "https://www.ffta.fr/epreuve/27122",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27122",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27122",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27122",
       "status": ""
     },
     {
@@ -1071,9 +1026,9 @@
       "city": "",
       "club": "(PUJAUT)",
       "department": "30",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27948",
+      "detail_url": "https://www.ffta.fr/epreuve/27948",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27948",
+      "source_url": "https://www.ffta.fr/epreuve/27948",
       "status": ""
     },
     {
@@ -1086,9 +1041,9 @@
       "city": "",
       "club": "(MORNAS)",
       "department": "84",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/26718",
+      "detail_url": "https://www.ffta.fr/epreuve/26718",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/26718",
+      "source_url": "https://www.ffta.fr/epreuve/26718",
       "status": ""
     },
     {
@@ -1116,9 +1071,9 @@
       "city": "",
       "club": "(ANDUZE)",
       "department": "30",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27152",
+      "detail_url": "https://www.ffta.fr/epreuve/27152",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27152",
+      "source_url": "https://www.ffta.fr/epreuve/27152",
       "status": ""
     },
     {
@@ -1131,9 +1086,9 @@
       "city": "",
       "club": "(ANDUZE)",
       "department": "30",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27154",
+      "detail_url": "https://www.ffta.fr/epreuve/27154",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27154",
+      "source_url": "https://www.ffta.fr/epreuve/27154",
       "status": ""
     }
   ]
