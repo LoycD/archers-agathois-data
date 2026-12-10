@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updated_at": "2026-12-10T03:41:30+00:00",
+  "updated_at": "2026-12-10T23:33:27+00:00",
   "source": "FFTA competitions calendar",
   "departments": [
     "11",
@@ -396,9 +396,9 @@
       "city": "",
       "club": "(ST MARTIN DE CRAU)",
       "department": "13",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/26683",
+      "detail_url": "https://www.ffta.fr/epreuve/26683",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/26683",
+      "source_url": "https://www.ffta.fr/epreuve/26683",
       "status": ""
     },
     {
@@ -667,7 +667,7 @@
       "club": "(ST GENIES DE MALGOIRES)",
       "department": "30",
       "detail_url": "https://www.ffta.fr/epreuve/27113",
-      "mandate_url": "",
+      "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/1122f97fa16c2.pdf",
       "source_url": "https://www.ffta.fr/epreuve/27113",
       "status": ""
     },
@@ -742,7 +742,7 @@
       "club": "(BLAGNAC)",
       "department": "31",
       "detail_url": "https://www.ffta.fr/epreuve/27118",
-      "mandate_url": "",
+      "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/112303c5ae16c9.pdf",
       "source_url": "https://www.ffta.fr/epreuve/27118",
       "status": ""
     },
