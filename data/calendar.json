@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updated_at": "2026-12-09T12:00:05+00:00",
+  "updated_at": "2026-12-10T03:41:30+00:00",
   "source": "FFTA competitions calendar",
   "departments": [
     "11",
@@ -22,8 +22,8 @@
     "taen"
   ],
   "range": {
-    "start": "2026-11-09",
-    "end": "2027-12-09"
+    "start": "2026-11-10",
+    "end": "2027-12-10"
   },
   "competitions": [
     {
@@ -396,9 +396,9 @@
       "city": "",
       "club": "(ST MARTIN DE CRAU)",
       "department": "13",
-      "detail_url": "https://www.ffta.fr/epreuve/26683",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26683",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/26683",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26683",
       "status": ""
     },
     {
@@ -712,7 +712,7 @@
       "club": "(PEROLS)",
       "department": "34",
       "detail_url": "https://www.ffta.fr/epreuve/27115",
-      "mandate_url": "",
+      "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/1122ca63eb98bd.pdf",
       "source_url": "https://www.ffta.fr/epreuve/27115",
       "status": ""
     },
@@ -786,9 +786,9 @@
       "city": "",
       "club": "(ISTRES)",
       "department": "13",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/26704",
+      "detail_url": "https://www.ffta.fr/epreuve/26704",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/1121b7d55a277.pdf",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/26704",
+      "source_url": "https://www.ffta.fr/epreuve/26704",
       "status": ""
     },
     {
@@ -801,9 +801,9 @@
       "city": "",
       "club": "(BEAUCAIRE)",
       "department": "30",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27131",
+      "detail_url": "https://www.ffta.fr/epreuve/27131",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/11222314d2452.pdf",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27131",
+      "source_url": "https://www.ffta.fr/epreuve/27131",
       "status": ""
     },
     {
@@ -816,9 +816,9 @@
       "city": "",
       "club": "(L UNION)",
       "department": "31",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27124",
+      "detail_url": "https://www.ffta.fr/epreuve/27124",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27124",
+      "source_url": "https://www.ffta.fr/epreuve/27124",
       "status": ""
     },
     {
@@ -831,9 +831,9 @@
       "city": "",
       "club": "(LUNEL)",
       "department": "34",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27122",
+      "detail_url": "https://www.ffta.fr/epreuve/27122",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27122",
+      "source_url": "https://www.ffta.fr/epreuve/27122",
       "status": ""
     },
     {
