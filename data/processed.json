@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated_at": "2026-12-10T22:58:55+00:00",
+  "updated_at": "2026-12-11T15:18:58+00:00",
   "processed_urls": [
     "https://extranet.ffta.fr/pdfresultats/2025/3_0000000_20250929_72260.pdf",
     "https://extranet.ffta.fr/pdfresultats/2025/3_0126072_20251019_74502.pdf",
@@ -1599,6 +1599,7 @@
     "https://extranet.ffta.fr/pdfresultats/2026/I_0976124_20261003_77346.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/I_0976130_20261114_78864.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/I_1017017_20260130_73036.pdf",
+    "https://extranet.ffta.fr/pdfresultats/2026/I_1033078_20261205_81682.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/I_1033091_20261031_77628.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/I_1033094_20261121_81666.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/I_1033097_20260117_73459.pdf",
@@ -1885,6 +1886,7 @@
     "https://extranet.ffta.fr/pdfresultats/2026/S_0000000_20261128_81613.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/S_0000000_20261203_81667.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/S_0000000_20261203_81689.pdf",
+    "https://extranet.ffta.fr/pdfresultats/2026/S_0000001_20261210_81301.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/S_0101005_20260131_74024.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/S_0101007_20261128_78645.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/S_0101010_20261115_78211.pdf",
@@ -1964,6 +1966,7 @@
     "https://extranet.ffta.fr/pdfresultats/2026/S_0169188_20260130_72751.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/S_0169188_20260201_72753.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/S_0169188_20261126_79139.pdf",
+    "https://extranet.ffta.fr/pdfresultats/2026/S_0169188_20261210_79138.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/S_0169190_20260110_74305.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/S_0169192_20261114_77980.pdf",
     "https://extranet.ffta.fr/pdfresultats/2026/S_0169192_20261114_77981.pdf",
