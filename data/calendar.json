@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updated_at": "2026-12-11T15:48:57+00:00",
+  "updated_at": "2026-12-12T09:56:16+00:00",
   "source": "FFTA competitions calendar",
   "departments": [
     "11",
@@ -22,25 +22,10 @@
     "taen"
   ],
   "range": {
-    "start": "2026-11-11",
-    "end": "2027-12-11"
+    "start": "2026-11-12",
+    "end": "2027-12-12"
   },
   "competitions": [
-    {
-      "ffta_id": "27060",
-      "title": "2X18 M CONDOM a CONDOM",
-      "discipline": "18m",
-      "discipline_label": "Tir a 18m",
-      "start_date": "2026-11-11",
-      "end_date": "2026-11-11",
-      "city": "",
-      "club": "(CONDOM)",
-      "department": "32",
-      "detail_url": "https://www.ffta.fr/epreuve/27060",
-      "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/11184aa51628b8.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27060",
-      "status": ""
-    },
     {
       "ffta_id": "26659",
       "title": "CONCOURS SALLE 18M a MIRAMAS",
@@ -396,9 +381,9 @@
       "city": "",
       "club": "(ST MARTIN DE CRAU)",
       "department": "13",
-      "detail_url": "https://www.ffta.fr/epreuve/26683",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26683",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/26683",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26683",
       "status": ""
     },
     {
@@ -456,9 +441,9 @@
       "city": "",
       "club": "(MORIERES LES AVIGNON)",
       "department": "84",
-      "detail_url": "https://www.ffta.fr/epreuve/26689",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26689",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/26689",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26689",
       "status": ""
     },
     {
@@ -531,9 +516,9 @@
       "city": "",
       "club": "(VEDENE)",
       "department": "84",
-      "detail_url": "https://www.ffta.fr/epreuve/26690",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26690",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111ec541beb8a6.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/26690",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26690",
       "status": ""
     },
     {
@@ -636,9 +621,9 @@
       "city": "",
       "club": "(CAVAILLON)",
       "department": "84",
-      "detail_url": "https://www.ffta.fr/epreuve/26692",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26692",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/26692",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26692",
       "status": ""
     },
     {
@@ -651,9 +636,9 @@
       "city": "",
       "club": "(CARCASSONNE)",
       "department": "11",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27117",
+      "detail_url": "https://www.ffta.fr/epreuve/27117",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111fa7058f5847.pdf",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27117",
+      "source_url": "https://www.ffta.fr/epreuve/27117",
       "status": ""
     },
     {
@@ -666,9 +651,9 @@
       "city": "",
       "club": "(ST GENIES DE MALGOIRES)",
       "department": "30",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27113",
+      "detail_url": "https://www.ffta.fr/epreuve/27113",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/1122f97fa16c2.pdf",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27113",
+      "source_url": "https://www.ffta.fr/epreuve/27113",
       "status": ""
     },
     {
@@ -681,9 +666,9 @@
       "city": "",
       "club": "(TOULOUSE)",
       "department": "31",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27112",
+      "detail_url": "https://www.ffta.fr/epreuve/27112",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111ef4b176c631.pdf",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27112",
+      "source_url": "https://www.ffta.fr/epreuve/27112",
       "status": ""
     },
     {
@@ -696,9 +681,9 @@
       "city": "",
       "club": "(AUCH)",
       "department": "32",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27114",
+      "detail_url": "https://www.ffta.fr/epreuve/27114",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27114",
+      "source_url": "https://www.ffta.fr/epreuve/27114",
       "status": ""
     },
     {
@@ -711,9 +696,9 @@
       "city": "",
       "club": "(PEROLS)",
       "department": "34",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27115",
+      "detail_url": "https://www.ffta.fr/epreuve/27115",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/1122ca63eb98bd.pdf",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27115",
+      "source_url": "https://www.ffta.fr/epreuve/27115",
       "status": ""
     },
     {
@@ -726,9 +711,9 @@
       "city": "",
       "club": "ARC CLUB DE NIMES",
       "department": "30",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27691",
+      "detail_url": "https://www.ffta.fr/epreuve/27691",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27691",
+      "source_url": "https://www.ffta.fr/epreuve/27691",
       "status": ""
     },
     {
@@ -756,9 +741,9 @@
       "city": "",
       "club": "(L ISLE JOURDAIN)",
       "department": "32",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27119",
+      "detail_url": "https://www.ffta.fr/epreuve/27119",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27119",
+      "source_url": "https://www.ffta.fr/epreuve/27119",
       "status": ""
     },
     {
@@ -771,9 +756,9 @@
       "city": "",
       "club": "(PERPIGNAN)",
       "department": "66",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27120",
+      "detail_url": "https://www.ffta.fr/epreuve/27120",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/11142dc5ebb807.pdf",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27120",
+      "source_url": "https://www.ffta.fr/epreuve/27120",
       "status": ""
     },
     {
