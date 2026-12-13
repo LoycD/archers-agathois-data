@@ -1,9 +1,313 @@
 {
   "version": 4,
-  "updated_at": "2026-12-13T04:36:31+00:00",
+  "updated_at": "2026-12-13T21:53:10+00:00",
   "source": "FFTA official competition result PDFs",
   "parser": "multi-discipline-v4.1-tae-sections",
   "results": [
+    {
+      "id": "788ccebe0b32fa306681fd67",
+      "licence": "1040387P",
+      "name": "Pascal Germain",
+      "date": "2026-12-13",
+      "competition": "TIR A 18 M - Tir a 18m (2X18M)",
+      "place": "BEZIERS",
+      "discipline": "18m",
+      "category": "S2HCO",
+      "departure": 1,
+      "series": [
+        264,
+        276
+      ],
+      "score": 540,
+      "rank": 4,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134119_20261213_77954.pdf"
+    },
+    {
+      "id": "3b8676a757cd800da7232db7",
+      "licence": "1039541B",
+      "name": "Louane Peyre",
+      "date": "2026-12-13",
+      "competition": "TIR A 18 M - Tir a 18m (2X18M)",
+      "place": "BEZIERS",
+      "discipline": "18m",
+      "category": "U15FCO",
+      "departure": 1,
+      "series": [
+        173,
+        172
+      ],
+      "score": 345,
+      "rank": 1,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134119_20261213_77954.pdf"
+    },
+    {
+      "id": "d5a1d6766c8a957acca4fbae",
+      "licence": "1039535V",
+      "name": "Elodie Peyre",
+      "date": "2026-12-13",
+      "competition": "TIR A 18 M - Tir a 18m (2X18M)",
+      "place": "BEZIERS",
+      "discipline": "18m",
+      "category": "S2FCO",
+      "departure": 1,
+      "series": [
+        264,
+        271
+      ],
+      "score": 535,
+      "rank": 1,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134119_20261213_77954.pdf"
+    },
+    {
+      "id": "f8283fafbd8d41bb752585b5",
+      "licence": "1034590Q",
+      "name": "Francois Pujo",
+      "date": "2026-12-13",
+      "competition": "TIR A 18 M - Tir a 18m (2X18M)",
+      "place": "BEZIERS",
+      "discipline": "18m",
+      "category": "S3HBB",
+      "departure": 2,
+      "series": [
+        241,
+        225
+      ],
+      "score": 466,
+      "rank": null,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134119_20261213_77954.pdf"
+    },
+    {
+      "id": "9e1eab84f129f519976bb4d1",
+      "licence": "1034590Q",
+      "name": "Francois Pujo",
+      "date": "2026-12-13",
+      "competition": "TIR A 18 M - Tir a 18m (2X18M)",
+      "place": "BEZIERS",
+      "discipline": "18m",
+      "category": "S3HBB",
+      "departure": 1,
+      "series": [
+        226,
+        244
+      ],
+      "score": 470,
+      "rank": 3,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134119_20261213_77954.pdf"
+    },
+    {
+      "id": "38472232c877151229631892",
+      "licence": "1022936K",
+      "name": "Severine Fernandez",
+      "date": "2026-12-13",
+      "competition": "TIR A 18 M - Tir a 18m (2X18M)",
+      "place": "BEZIERS",
+      "discipline": "18m",
+      "category": "S2FBB",
+      "departure": 2,
+      "series": [
+        193,
+        201
+      ],
+      "score": 394,
+      "rank": null,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134119_20261213_77954.pdf"
+    },
+    {
+      "id": "3299b2d0d168e0d5f0ec968b",
+      "licence": "1022936K",
+      "name": "Severine Fernandez",
+      "date": "2026-12-13",
+      "competition": "TIR A 18 M - Tir a 18m (2X18M)",
+      "place": "BEZIERS",
+      "discipline": "18m",
+      "category": "S2FBB",
+      "departure": 1,
+      "series": [
+        177,
+        199
+      ],
+      "score": 376,
+      "rank": 2,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134119_20261213_77954.pdf"
+    },
+    {
+      "id": "b762828f396c1c19283008ff",
+      "licence": "0969845E",
+      "name": "Eric Benard",
+      "date": "2026-12-13",
+      "competition": "TIR A 18 M - Tir a 18m (2X18M)",
+      "place": "BEZIERS",
+      "discipline": "18m",
+      "category": "S3HBB",
+      "departure": 2,
+      "series": [
+        220,
+        212
+      ],
+      "score": 432,
+      "rank": null,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134119_20261213_77954.pdf"
+    },
+    {
+      "id": "e6fa89f7de3fef4121ba3c8c",
+      "licence": "0969845E",
+      "name": "Eric Benard",
+      "date": "2026-12-13",
+      "competition": "TIR A 18 M - Tir a 18m (2X18M)",
+      "place": "BEZIERS",
+      "discipline": "18m",
+      "category": "S3HBB",
+      "departure": 1,
+      "series": [
+        250,
+        230
+      ],
+      "score": 480,
+      "rank": 2,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134119_20261213_77954.pdf"
+    },
+    {
+      "id": "c3445188707e1e78073cf2fb",
+      "licence": "0969843C",
+      "name": "Anne Barbara Benard",
+      "date": "2026-12-13",
+      "competition": "TIR A 18 M - Tir a 18m (2X18M)",
+      "place": "BEZIERS",
+      "discipline": "18m",
+      "category": "S3FBB",
+      "departure": 2,
+      "series": [
+        234,
+        256
+      ],
+      "score": 490,
+      "rank": null,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134119_20261213_77954.pdf"
+    },
+    {
+      "id": "3186831e2344e99b8ff41c99",
+      "licence": "0969843C",
+      "name": "Anne Barbara Benard",
+      "date": "2026-12-13",
+      "competition": "TIR A 18 M - Tir a 18m (2X18M)",
+      "place": "BEZIERS",
+      "discipline": "18m",
+      "category": "S3FBB",
+      "departure": 1,
+      "series": [
+        240,
+        255
+      ],
+      "score": 495,
+      "rank": 1,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134119_20261213_77954.pdf"
+    },
+    {
+      "id": "ae69207fdb695ed04c8d1f59",
+      "licence": "0671231Z",
+      "name": "Christel Puig",
+      "date": "2026-12-13",
+      "competition": "TIR A 18 M - Tir a 18m (2X18M)",
+      "place": "BEZIERS",
+      "discipline": "18m",
+      "category": "S3HBB",
+      "departure": 2,
+      "series": [
+        253,
+        254
+      ],
+      "score": 507,
+      "rank": null,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134119_20261213_77954.pdf"
+    },
+    {
+      "id": "a4b35bf8d22c81b6ed1069c7",
+      "licence": "0671231Z",
+      "name": "Christel Puig",
+      "date": "2026-12-13",
+      "competition": "TIR A 18 M - Tir a 18m (2X18M)",
+      "place": "BEZIERS",
+      "discipline": "18m",
+      "category": "S3HBB",
+      "departure": 1,
+      "series": [
+        252,
+        253
+      ],
+      "score": 505,
+      "rank": 1,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134119_20261213_77954.pdf"
+    },
+    {
+      "id": "32fab702ca6f897e37f89179",
+      "licence": "0319272K",
+      "name": "Laurent Zdyb",
+      "date": "2026-12-13",
+      "competition": "TIR A 18 M - Tir a 18m (2X18M)",
+      "place": "BEZIERS",
+      "discipline": "18m",
+      "category": "S2HCO",
+      "departure": 1,
+      "series": [
+        287,
+        282
+      ],
+      "score": 569,
+      "rank": 2,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134119_20261213_77954.pdf"
+    },
+    {
+      "id": "f6c116ffb4dba332dc2ac16e",
+      "licence": "0015250B",
+      "name": "Loic Dupuy",
+      "date": "2026-12-13",
+      "competition": "TIR A 18 M - Tir a 18m (2X18M)",
+      "place": "BEZIERS",
+      "discipline": "18m",
+      "category": "S2HCL",
+      "departure": 2,
+      "series": [
+        220,
+        158
+      ],
+      "score": 378,
+      "rank": null,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134119_20261213_77954.pdf"
+    },
+    {
+      "id": "322a8a1780df8d0ae0c0a1e9",
+      "licence": "0015250B",
+      "name": "Loic Dupuy",
+      "date": "2026-12-13",
+      "competition": "TIR A 18 M - Tir a 18m (2X18M)",
+      "place": "BEZIERS",
+      "discipline": "18m",
+      "category": "S2HCL",
+      "departure": 1,
+      "series": [
+        233,
+        225
+      ],
+      "score": 458,
+      "rank": 6,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134119_20261213_77954.pdf"
+    },
     {
       "id": "372834f12c7b0cd17765f53d",
       "licence": "1034590Q",
