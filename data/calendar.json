@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updated_at": "2026-12-13T04:55:49+00:00",
+  "updated_at": "2026-12-13T22:17:42+00:00",
   "source": "FFTA competitions calendar",
   "departments": [
     "11",
@@ -441,9 +441,9 @@
       "city": "",
       "club": "(MORIERES LES AVIGNON)",
       "department": "84",
-      "detail_url": "https://www.ffta.fr/epreuve/26689",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26689",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/26689",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26689",
       "status": ""
     },
     {
@@ -741,9 +741,9 @@
       "city": "",
       "club": "(L ISLE JOURDAIN)",
       "department": "32",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27119",
+      "detail_url": "https://www.ffta.fr/epreuve/27119",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27119",
+      "source_url": "https://www.ffta.fr/epreuve/27119",
       "status": ""
     },
     {
@@ -756,9 +756,9 @@
       "city": "",
       "club": "(PERPIGNAN)",
       "department": "66",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27120",
+      "detail_url": "https://www.ffta.fr/epreuve/27120",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/11142dc5ebb807.pdf",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27120",
+      "source_url": "https://www.ffta.fr/epreuve/27120",
       "status": ""
     },
     {
