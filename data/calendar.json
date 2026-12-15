@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updated_at": "2026-12-14T14:55:14+00:00",
+  "updated_at": "2026-12-15T14:26:41+00:00",
   "source": "FFTA competitions calendar",
   "departments": [
     "11",
@@ -22,85 +22,10 @@
     "taen"
   ],
   "range": {
-    "start": "2026-11-14",
-    "end": "2027-12-14"
+    "start": "2026-11-15",
+    "end": "2027-12-15"
   },
   "competitions": [
-    {
-      "ffta_id": "26659",
-      "title": "CONCOURS SALLE 18M a MIRAMAS",
-      "discipline": "18m",
-      "discipline_label": "Tir a 18m",
-      "start_date": "2026-11-14",
-      "end_date": "2026-11-15",
-      "city": "",
-      "club": "(MIRAMAS)",
-      "department": "13",
-      "detail_url": "https://www.ffta.fr/epreuve/26659",
-      "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111934d568c1b.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/26659",
-      "status": ""
-    },
-    {
-      "ffta_id": "27065",
-      "title": "18M TOULOUSE TAC NOV 2026 a TOULOUSE",
-      "discipline": "18m",
-      "discipline_label": "Tir a 18m",
-      "start_date": "2026-11-14",
-      "end_date": "2026-11-15",
-      "city": "",
-      "club": "(TOULOUSE)",
-      "department": "31",
-      "detail_url": "https://www.ffta.fr/epreuve/27065",
-      "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/1116e7a34f9e7c.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27065",
-      "status": ""
-    },
-    {
-      "ffta_id": "27064",
-      "title": "CONCOURS 100% MASCULIN a AUCH",
-      "discipline": "18m",
-      "discipline_label": "Tir a 18m",
-      "start_date": "2026-11-14",
-      "end_date": "2026-11-14",
-      "city": "",
-      "club": "(AUCH)",
-      "department": "32",
-      "detail_url": "https://www.ffta.fr/epreuve/27064",
-      "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/1118800159aea6.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27064",
-      "status": ""
-    },
-    {
-      "ffta_id": "27063",
-      "title": "CONCOURS FRANCOIS NAVAJAS a BOMPAS",
-      "discipline": "18m",
-      "discipline_label": "Tir a 18m",
-      "start_date": "2026-11-14",
-      "end_date": "2026-11-15",
-      "city": "",
-      "club": "(BOMPAS)",
-      "department": "66",
-      "detail_url": "https://www.ffta.fr/epreuve/27063",
-      "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111ba192c5cf99.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27063",
-      "status": ""
-    },
-    {
-      "ffta_id": "26664",
-      "title": "TIR EN SALLE 2X 18M a BOLLENE",
-      "discipline": "18m",
-      "discipline_label": "TIR EN SALLE 2X 18M a BOLLENE",
-      "start_date": "2026-11-14",
-      "end_date": "2026-11-15",
-      "city": "",
-      "club": "(BOLLENE)",
-      "department": "84",
-      "detail_url": "https://www.ffta.fr/epreuve/26664",
-      "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/1110cf324bf57d.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/26664",
-      "status": ""
-    },
     {
       "ffta_id": "27068",
       "title": "CONCOURS ARC CLUB ALESIEN a ALES",
@@ -699,6 +624,21 @@
       "detail_url": "https://www.ffta.fr/epreuve/27115",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/1122ca63eb98bd.pdf",
       "source_url": "https://www.ffta.fr/epreuve/27115",
+      "status": ""
+    },
+    {
+      "ffta_id": "29064",
+      "title": "CONCOURS TIR EN SALLE 2X18M a CAVAILLON",
+      "discipline": "18m",
+      "discipline_label": "Tir a 18m",
+      "start_date": "2027-01-13",
+      "end_date": "2027-01-13",
+      "city": "",
+      "club": "(CAVAILLON)",
+      "department": "84",
+      "detail_url": "https://www.ffta.fr/epreuve/29064",
+      "mandate_url": "",
+      "source_url": "https://www.ffta.fr/epreuve/29064",
       "status": ""
     },
     {
