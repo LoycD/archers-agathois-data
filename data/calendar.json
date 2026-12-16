@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updated_at": "2026-12-15T14:26:41+00:00",
+  "updated_at": "2026-12-16T08:50:10+00:00",
   "source": "FFTA competitions calendar",
   "departments": [
     "11",
@@ -22,40 +22,10 @@
     "taen"
   ],
   "range": {
-    "start": "2026-11-15",
-    "end": "2027-12-15"
+    "start": "2026-11-16",
+    "end": "2027-12-16"
   },
   "competitions": [
-    {
-      "ffta_id": "27068",
-      "title": "CONCOURS ARC CLUB ALESIEN a ALES",
-      "discipline": "18m",
-      "discipline_label": "Tir a 18m",
-      "start_date": "2026-11-15",
-      "end_date": "2026-11-15",
-      "city": "",
-      "club": "(ALES)",
-      "department": "30",
-      "detail_url": "https://www.ffta.fr/epreuve/27068",
-      "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/1115589864459.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27068",
-      "status": ""
-    },
-    {
-      "ffta_id": "27066",
-      "title": "CONCOURS SELECTIF D'AUTOMNE a LUNEL",
-      "discipline": "18m",
-      "discipline_label": "Tir a 18m",
-      "start_date": "2026-11-15",
-      "end_date": "2026-11-15",
-      "city": "",
-      "club": "(LUNEL)",
-      "department": "34",
-      "detail_url": "https://www.ffta.fr/epreuve/27066",
-      "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/1116f3b15d457d.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27066",
-      "status": ""
-    },
     {
       "ffta_id": "26665",
       "title": "SELECTIF 2 X 18M a MARIGNANE",
@@ -441,9 +411,9 @@
       "city": "",
       "club": "(VEDENE)",
       "department": "84",
-      "detail_url": "https://www.ffta.fr/epreuve/26690",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26690",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111ec541beb8a6.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/26690",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26690",
       "status": ""
     },
     {
@@ -471,9 +441,9 @@
       "city": "",
       "club": "(MIRAMAS)",
       "department": "13",
-      "detail_url": "https://www.ffta.fr/epreuve/26695",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26695",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111ebcd27d1934.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/26695",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26695",
       "status": ""
     },
     {
@@ -546,9 +516,9 @@
       "city": "",
       "club": "(CAVAILLON)",
       "department": "84",
-      "detail_url": "https://www.ffta.fr/epreuve/26692",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26692",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/1123c7f166e324.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/26692",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26692",
       "status": ""
     },
     {
@@ -711,9 +681,9 @@
       "city": "",
       "club": "(ISTRES)",
       "department": "13",
-      "detail_url": "https://www.ffta.fr/epreuve/26704",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26704",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/1121b7d55a277.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/26704",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26704",
       "status": ""
     },
     {
@@ -757,7 +727,7 @@
       "club": "(LUNEL)",
       "department": "34",
       "detail_url": "https://www.ffta.fr/epreuve/27122",
-      "mandate_url": "",
+      "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/112410821353d3.pdf",
       "source_url": "https://www.ffta.fr/epreuve/27122",
       "status": ""
     },
@@ -786,9 +756,9 @@
       "city": "",
       "club": "(ST MARTIN DE CRAU)",
       "department": "13",
-      "detail_url": "https://www.ffta.fr/epreuve/26711",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26711",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/26711",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26711",
       "status": ""
     },
     {
@@ -876,9 +846,9 @@
       "city": "",
       "club": "(MONTEUX)",
       "department": "84",
-      "detail_url": "https://www.ffta.fr/epreuve/26713",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26713",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/26713",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26713",
       "status": ""
     },
     {
@@ -891,9 +861,9 @@
       "city": "",
       "club": "(MONTEUX)",
       "department": "84",
-      "detail_url": "https://www.ffta.fr/epreuve/26714",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26714",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/26714",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26714",
       "status": ""
     },
     {
@@ -907,7 +877,7 @@
       "club": "(AUCH)",
       "department": "34",
       "detail_url": "https://www.ffta.fr/epreuve/27144",
-      "mandate_url": "",
+      "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/11241082c9ebf.pdf",
       "source_url": "https://www.ffta.fr/epreuve/27144",
       "status": ""
     },
@@ -921,9 +891,9 @@
       "city": "",
       "club": "(DRAGUIGNAN)",
       "department": "84",
-      "detail_url": "https://www.ffta.fr/epreuve/26715",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26715",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/26715",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26715",
       "status": ""
     },
     {
@@ -936,9 +906,9 @@
       "city": "",
       "club": "(DRAGUIGNAN)",
       "department": "84",
-      "detail_url": "https://www.ffta.fr/epreuve/26716",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26716",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/26716",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26716",
       "status": ""
     },
     {
