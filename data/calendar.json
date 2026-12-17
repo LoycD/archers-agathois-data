@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updated_at": "2026-12-17T06:38:27+00:00",
+  "updated_at": "2026-12-17T13:47:30+00:00",
   "source": "FFTA competitions calendar",
   "departments": [
     "11",
@@ -351,9 +351,9 @@
       "city": "",
       "club": "(ST LAURENT D AIGOUZE)",
       "department": "30",
-      "detail_url": "https://www.ffta.fr/epreuve/27102",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27102",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111d4b85f2415a.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27102",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27102",
       "status": ""
     },
     {
@@ -381,9 +381,9 @@
       "city": "",
       "club": "(AUCH)",
       "department": "32",
-      "detail_url": "https://www.ffta.fr/epreuve/27101",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27101",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/1122691ecb2a2.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27101",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27101",
       "status": ""
     },
     {
@@ -396,9 +396,9 @@
       "city": "",
       "club": "(LATTES)",
       "department": "34",
-      "detail_url": "https://www.ffta.fr/epreuve/27104",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27104",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111de483b3a8de.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27104",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27104",
       "status": ""
     },
     {
@@ -606,9 +606,9 @@
       "city": "",
       "club": "ARC CLUB DE NIMES",
       "department": "30",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27691",
+      "detail_url": "https://www.ffta.fr/epreuve/27691",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27691",
+      "source_url": "https://www.ffta.fr/epreuve/27691",
       "status": ""
     },
     {
@@ -741,9 +741,9 @@
       "city": "",
       "club": "(ST MARTIN DE CRAU)",
       "department": "13",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/26711",
+      "detail_url": "https://www.ffta.fr/epreuve/26711",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/26711",
+      "source_url": "https://www.ffta.fr/epreuve/26711",
       "status": ""
     },
     {
