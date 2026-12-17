@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updated_at": "2026-12-17T13:47:30+00:00",
+  "updated_at": "2026-12-17T22:30:41+00:00",
   "source": "FFTA competitions calendar",
   "departments": [
     "11",
@@ -351,9 +351,9 @@
       "city": "",
       "club": "(ST LAURENT D AIGOUZE)",
       "department": "30",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27102",
+      "detail_url": "https://www.ffta.fr/epreuve/27102",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111d4b85f2415a.pdf",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27102",
+      "source_url": "https://www.ffta.fr/epreuve/27102",
       "status": ""
     },
     {
@@ -381,9 +381,9 @@
       "city": "",
       "club": "(AUCH)",
       "department": "32",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27101",
+      "detail_url": "https://www.ffta.fr/epreuve/27101",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/1122691ecb2a2.pdf",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27101",
+      "source_url": "https://www.ffta.fr/epreuve/27101",
       "status": ""
     },
     {
@@ -396,9 +396,9 @@
       "city": "",
       "club": "(LATTES)",
       "department": "34",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27104",
+      "detail_url": "https://www.ffta.fr/epreuve/27104",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111de483b3a8de.pdf",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27104",
+      "source_url": "https://www.ffta.fr/epreuve/27104",
       "status": ""
     },
     {
@@ -456,9 +456,9 @@
       "city": "",
       "club": "(ST GENIES DE MALGOIRES)",
       "department": "30",
-      "detail_url": "https://www.ffta.fr/epreuve/27111",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27111",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27111",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27111",
       "status": ""
     },
     {
@@ -471,9 +471,9 @@
       "city": "",
       "club": "(FRONTON)",
       "department": "31",
-      "detail_url": "https://www.ffta.fr/epreuve/27110",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27110",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/1121af95499c23.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27110",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27110",
       "status": ""
     },
     {
@@ -486,9 +486,9 @@
       "city": "",
       "club": "(BESSAN)",
       "department": "34",
-      "detail_url": "https://www.ffta.fr/epreuve/27108",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27108",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111fe5c5743a47.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27108",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27108",
       "status": ""
     },
     {
@@ -501,9 +501,9 @@
       "city": "",
       "club": "(PERPIGNAN)",
       "department": "66",
-      "detail_url": "https://www.ffta.fr/epreuve/27105",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27105",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/1123ca457d86a9.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27105",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27105",
       "status": ""
     },
     {
@@ -636,9 +636,9 @@
       "city": "",
       "club": "(L ISLE JOURDAIN)",
       "department": "32",
-      "detail_url": "https://www.ffta.fr/epreuve/27119",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27119",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/1123b3e463d0e2.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27119",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27119",
       "status": ""
     },
     {
@@ -651,9 +651,9 @@
       "city": "",
       "club": "(PERPIGNAN)",
       "department": "66",
-      "detail_url": "https://www.ffta.fr/epreuve/27120",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27120",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/11142dc5ebb807.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27120",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27120",
       "status": ""
     },
     {
@@ -786,9 +786,9 @@
       "city": "",
       "club": "(PEROLS)",
       "department": "34",
-      "detail_url": "https://www.ffta.fr/epreuve/27140",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27140",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27140",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27140",
       "status": ""
     },
     {
@@ -816,9 +816,9 @@
       "city": "",
       "club": "(LATTES)",
       "department": "34",
-      "detail_url": "https://www.ffta.fr/epreuve/27143",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27143",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111fd47326bd91.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27143",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27143",
       "status": ""
     },
     {
@@ -861,9 +861,9 @@
       "city": "",
       "club": "(AUCH)",
       "department": "34",
-      "detail_url": "https://www.ffta.fr/epreuve/27144",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27144",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/11241082c9ebf.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27144",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27144",
       "status": ""
     },
     {
@@ -936,9 +936,9 @@
       "city": "",
       "club": "(LUNEL)",
       "department": "34",
-      "detail_url": "https://www.ffta.fr/epreuve/27149",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27149",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27149",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27149",
       "status": ""
     },
     {
