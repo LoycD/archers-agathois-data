@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updated_at": "2026-12-18T05:55:38+00:00",
+  "updated_at": "2026-12-18T13:23:53+00:00",
   "source": "FFTA competitions calendar",
   "departments": [
     "11",
@@ -111,9 +111,9 @@
       "city": "",
       "club": "(MURET)",
       "department": "31",
-      "detail_url": "https://www.ffta.fr/epreuve/27077",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27077",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/1118a775320a43.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27077",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27077",
       "status": ""
     },
     {
@@ -141,9 +141,9 @@
       "city": "",
       "club": "(TOULOUSE)",
       "department": "31",
-      "detail_url": "https://www.ffta.fr/epreuve/28242",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/28242",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/28242",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/28242",
       "status": ""
     },
     {
@@ -171,9 +171,9 @@
       "city": "",
       "club": "(BALMA)",
       "department": "31",
-      "detail_url": "https://www.ffta.fr/epreuve/27086",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27086",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111d1942bfa265.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27086",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27086",
       "status": ""
     },
     {
@@ -306,9 +306,9 @@
       "city": "",
       "club": "(LEGUEVIN)",
       "department": "31",
-      "detail_url": "https://www.ffta.fr/epreuve/27439",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27439",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111ca6e11049dc.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27439",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27439",
       "status": ""
     },
     {
@@ -471,9 +471,9 @@
       "city": "",
       "club": "(FRONTON)",
       "department": "31",
-      "detail_url": "https://www.ffta.fr/epreuve/27110",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27110",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/1121af95499c23.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27110",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27110",
       "status": ""
     },
     {
@@ -561,9 +561,9 @@
       "city": "",
       "club": "(TOULOUSE)",
       "department": "31",
-      "detail_url": "https://www.ffta.fr/epreuve/27112",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27112",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111ef4b176c631.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27112",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27112",
       "status": ""
     },
     {
@@ -621,9 +621,9 @@
       "city": "",
       "club": "(BLAGNAC)",
       "department": "31",
-      "detail_url": "https://www.ffta.fr/epreuve/27118",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27118",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/112303c5ae16c9.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27118",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27118",
       "status": ""
     },
     {
@@ -696,9 +696,9 @@
       "city": "",
       "club": "(L UNION)",
       "department": "31",
-      "detail_url": "https://www.ffta.fr/epreuve/27124",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27124",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27124",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27124",
       "status": ""
     },
     {
@@ -756,9 +756,9 @@
       "city": "",
       "club": "(BALMA)",
       "department": "31",
-      "detail_url": "https://www.ffta.fr/epreuve/27134",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27134",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27134",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27134",
       "status": ""
     },
     {
