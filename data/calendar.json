@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updated_at": "2026-12-21T06:21:00+00:00",
+  "updated_at": "2026-12-21T16:15:26+00:00",
   "source": "FFTA competitions calendar",
   "departments": [
     "11",
@@ -577,7 +577,7 @@
       "club": "(AUCH)",
       "department": "32",
       "detail_url": "https://www.ffta.fr/epreuve/27114",
-      "mandate_url": "",
+      "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/11254725ec7a03.pdf",
       "source_url": "https://www.ffta.fr/epreuve/27114",
       "status": ""
     },
@@ -786,9 +786,9 @@
       "city": "",
       "club": "(PEROLS)",
       "department": "34",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27140",
+      "detail_url": "https://www.ffta.fr/epreuve/27140",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27140",
+      "source_url": "https://www.ffta.fr/epreuve/27140",
       "status": ""
     },
     {
