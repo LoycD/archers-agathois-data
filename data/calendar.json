@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updated_at": "2026-12-22T14:39:25+00:00",
+  "updated_at": "2026-12-22T23:33:46+00:00",
   "source": "FFTA competitions calendar",
   "departments": [
     "11",
@@ -441,9 +441,9 @@
       "city": "",
       "club": "(ST GENIES DE MALGOIRES)",
       "department": "30",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27111",
+      "detail_url": "https://www.ffta.fr/epreuve/27111",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27111",
+      "source_url": "https://www.ffta.fr/epreuve/27111",
       "status": ""
     },
     {
@@ -591,9 +591,9 @@
       "city": "",
       "club": "ARC CLUB DE NIMES",
       "department": "30",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27691",
+      "detail_url": "https://www.ffta.fr/epreuve/27691",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27691",
+      "source_url": "https://www.ffta.fr/epreuve/27691",
       "status": ""
     },
     {
@@ -726,9 +726,9 @@
       "city": "",
       "club": "(ST MARTIN DE CRAU)",
       "department": "13",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/26711",
+      "detail_url": "https://www.ffta.fr/epreuve/26711",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/26711",
+      "source_url": "https://www.ffta.fr/epreuve/26711",
       "status": ""
     },
     {
@@ -1026,9 +1026,9 @@
       "city": "",
       "club": "(NIMES)",
       "department": "30",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/29394",
+      "detail_url": "https://www.ffta.fr/epreuve/29394",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/29394",
+      "source_url": "https://www.ffta.fr/epreuve/29394",
       "status": ""
     },
     {
@@ -1116,9 +1116,9 @@
       "city": "",
       "club": "(BEZIERS)",
       "department": "34",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/29424",
+      "detail_url": "https://www.ffta.fr/epreuve/29424",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/29424",
+      "source_url": "https://www.ffta.fr/epreuve/29424",
       "status": ""
     },
     {
@@ -1131,9 +1131,9 @@
       "city": "",
       "club": "(SOREDE)",
       "department": "66",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/29423",
+      "detail_url": "https://www.ffta.fr/epreuve/29423",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/29423",
+      "source_url": "https://www.ffta.fr/epreuve/29423",
       "status": ""
     },
     {
@@ -1146,9 +1146,9 @@
       "city": "",
       "club": "(LLUPIA)",
       "department": "66",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/29430",
+      "detail_url": "https://www.ffta.fr/epreuve/29430",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/29430",
+      "source_url": "https://www.ffta.fr/epreuve/29430",
       "status": ""
     },
     {
@@ -1167,21 +1167,6 @@
       "status": ""
     },
     {
-      "ffta_id": "29441",
-      "title": "ACM - 3D a MONTFERRAND",
-      "discipline": "3d",
-      "discipline_label": "Tir 3d",
-      "start_date": "2027-06-05",
-      "end_date": "2027-06-06",
-      "city": "",
-      "club": "(MONTFERRAND)",
-      "department": "11",
-      "detail_url": "https://www.ffta.fr/epreuve/29441",
-      "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/29441",
-      "status": ""
-    },
-    {
       "ffta_id": "29442",
       "title": "ACM - 3D a MONTFERRAND",
       "discipline": "3d",
@@ -1194,6 +1179,21 @@
       "detail_url": "https://www.ffta.fr/epreuve/29442",
       "mandate_url": "",
       "source_url": "https://www.ffta.fr/epreuve/29442",
+      "status": ""
+    },
+    {
+      "ffta_id": "29441",
+      "title": "ACM - 3D a MONTFERRAND",
+      "discipline": "3d",
+      "discipline_label": "Tir 3d",
+      "start_date": "2027-06-05",
+      "end_date": "2027-06-06",
+      "city": "",
+      "club": "(MONTFERRAND)",
+      "department": "11",
+      "detail_url": "https://www.ffta.fr/epreuve/29441",
+      "mandate_url": "",
+      "source_url": "https://www.ffta.fr/epreuve/29441",
       "status": ""
     },
     {
