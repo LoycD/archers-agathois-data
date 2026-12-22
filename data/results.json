@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated_at": "2026-12-21T15:40:54+00:00",
+  "updated_at": "2026-12-22T00:46:07+00:00",
   "source": "FFTA official competition result PDFs",
   "parser": "multi-discipline-v4.1-tae-sections",
   "results": [
@@ -136,6 +136,44 @@
       "rank": 1,
       "source": "ffta",
       "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1134123_20261219_77442.pdf"
+    },
+    {
+      "id": "82137265aa8e0737e8724cb7",
+      "licence": "0671231Z",
+      "name": "Christel Puig",
+      "date": "2026-12-19",
+      "competition": "CONCOURS EN SALLE DECEMBRE 2026 - Tir a 18m (2X18M)",
+      "place": "SAINT LAURENT D'AIGOUZE",
+      "discipline": "18m",
+      "category": "S3HBB",
+      "departure": 2,
+      "series": [
+        263,
+        256
+      ],
+      "score": 519,
+      "rank": null,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1130058_20261219_77398.pdf"
+    },
+    {
+      "id": "a3bddcd9969a6c05845d586a",
+      "licence": "0671231Z",
+      "name": "Christel Puig",
+      "date": "2026-12-19",
+      "competition": "CONCOURS EN SALLE DECEMBRE 2026 - Tir a 18m (2X18M)",
+      "place": "SAINT LAURENT D'AIGOUZE",
+      "discipline": "18m",
+      "category": "S3HBB",
+      "departure": 1,
+      "series": [
+        256,
+        239
+      ],
+      "score": 495,
+      "rank": 1,
+      "source": "ffta",
+      "source_url": "https://extranet.ffta.fr/pdfresultats/2026/S_1130058_20261219_77398.pdf"
     },
     {
       "id": "f012ee712c8d3269dcaced49",
