@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updated_at": "2026-12-23T23:32:00+00:00",
+  "updated_at": "2026-12-24T06:44:52+00:00",
   "source": "FFTA competitions calendar",
   "departments": [
     "11",
@@ -22,8 +22,8 @@
     "taen"
   ],
   "range": {
-    "start": "2026-11-23",
-    "end": "2027-12-23"
+    "start": "2026-11-24",
+    "end": "2027-12-24"
   },
   "competitions": [
     {
@@ -366,9 +366,9 @@
       "city": "",
       "club": "(VEDENE)",
       "department": "84",
-      "detail_url": "https://www.ffta.fr/epreuve/26690",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26690",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111ec541beb8a6.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/26690",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26690",
       "status": ""
     },
     {
@@ -381,9 +381,9 @@
       "city": "",
       "club": "(LE MONASTERE)",
       "department": "12",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27626",
+      "detail_url": "https://www.ffta.fr/epreuve/27626",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111bc3442b951e.pdf",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27626",
+      "source_url": "https://www.ffta.fr/epreuve/27626",
       "status": ""
     },
     {
@@ -681,9 +681,9 @@
       "city": "",
       "club": "(ST CYPRIEN)",
       "department": "66",
-      "detail_url": "https://www.ffta.fr/epreuve/27132",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27132",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27132",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27132",
       "status": "cancelled"
     },
     {
@@ -816,9 +816,9 @@
       "city": "",
       "club": "(AUCH)",
       "department": "34",
-      "detail_url": "https://www.ffta.fr/epreuve/27144",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27144",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/11241082c9ebf.pdf",
-      "source_url": "https://www.ffta.fr/epreuve/27144",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27144",
       "status": ""
     },
     {
@@ -1137,21 +1137,6 @@
       "status": ""
     },
     {
-      "ffta_id": "29442",
-      "title": "ACM - 3D a MONTFERRAND",
-      "discipline": "3d",
-      "discipline_label": "Tir 3d",
-      "start_date": "2027-06-05",
-      "end_date": "2027-06-06",
-      "city": "",
-      "club": "ACM-ARC CLUB MONTFERRAND",
-      "department": "11",
-      "detail_url": "https://www.ffta.fr/epreuve/29442",
-      "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/29442",
-      "status": ""
-    },
-    {
       "ffta_id": "29441",
       "title": "ACM - 3D a MONTFERRAND",
       "discipline": "3d",
@@ -1164,6 +1149,21 @@
       "detail_url": "https://www.ffta.fr/epreuve/29441",
       "mandate_url": "",
       "source_url": "https://www.ffta.fr/epreuve/29441",
+      "status": ""
+    },
+    {
+      "ffta_id": "29442",
+      "title": "ACM - 3D a MONTFERRAND",
+      "discipline": "3d",
+      "discipline_label": "Tir 3d",
+      "start_date": "2027-06-05",
+      "end_date": "2027-06-06",
+      "city": "",
+      "club": "ACM-ARC CLUB MONTFERRAND",
+      "department": "11",
+      "detail_url": "https://www.ffta.fr/epreuve/29442",
+      "mandate_url": "",
+      "source_url": "https://www.ffta.fr/epreuve/29442",
       "status": ""
     },
     {
