@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updated_at": "2026-12-26T22:27:14+00:00",
+  "updated_at": "2026-12-27T06:36:03+00:00",
   "source": "FFTA competitions calendar",
   "departments": [
     "11",
@@ -22,8 +22,8 @@
     "taen"
   ],
   "range": {
-    "start": "2026-11-26",
-    "end": "2027-12-26"
+    "start": "2026-11-27",
+    "end": "2027-12-27"
   },
   "competitions": [
     {
@@ -366,9 +366,9 @@
       "city": "",
       "club": "(VEDENE)",
       "department": "84",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/26690",
+      "detail_url": "https://www.ffta.fr/epreuve/26690",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/111ec541beb8a6.pdf",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/26690",
+      "source_url": "https://www.ffta.fr/epreuve/26690",
       "status": ""
     },
     {
