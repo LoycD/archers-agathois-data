@@ -34,9 +34,12 @@ DEPARTMENT_FILTERS = {
 # Périmètre utile au club.
 # "tae" n'est utilisé que pour un concours explicitement mixte TAEN + TAEI.
 ALLOWED = {"18m", "tae", "taei", "taen", "nature", "3d"}
+# "fr" est un périmètre de calendrier, pas un département de résidence.
+NATIONAL_SCOPE = "fr"
+NATIONAL_DISCIPLINES = ALLOWED | {"campagne", "beursault", "para", "run", "autre"}
 
 HEADERS = {
-    "User-Agent": "ArchersAgathoisCalendarCollector/1.4 (+https://github.com/LoycD/archers-agathois-data)",
+    "User-Agent": "ArchersAgathoisCalendarCollector/1.5 (+https://github.com/LoycD/archers-agathois-data)",
     "Accept-Language": "fr-FR,fr;q=0.9",
 }
 REQUEST_DELAY = 0.20
@@ -139,6 +142,55 @@ def classify_card(discipline_label: str, title: str, card_text: str) -> str:
     return "autre"
 
 
+def is_france_championship(title: str) -> bool:
+    """Uniquement les championnats de France, pas les tournois, sélectifs ou Coupes."""
+    text = re.sub(r"[^a-z0-9]+", " ", norm(title).lower()).strip()
+    match = re.search(r"\b(?:championnats?|champ|chpt|chpts|chp)\s+(?:de\s+)?france\b|^cdf\b", text)
+    if not match:
+        return False
+    return not bool(re.search(r"\b(?:selectif|selective|qualificatif|qualificative|qualification|qualifications)\b", text[:match.start()]))
+
+
+def classify_national(discipline_label: str, title: str, card_text: str) -> str:
+    """Les disciplines locales restent inchangées ; les France sont tous conservés."""
+    label = norm(discipline_label).lower()
+    full = norm(f"{discipline_label} {title}").lower()
+    if re.search(r"\bpara(?:[ -]|tir)", full):
+        return "para"
+    if "run archery" in full:
+        return "run"
+    if "beursault" in full:
+        return "beursault"
+    if "campagne" in full:
+        return "campagne"
+    discipline = classify_card(discipline_label, title, card_text)
+    if discipline in ALLOWED:
+        return discipline
+    # Certains France TAE ne précisent pas la variante dans la carte du calendrier.
+    if "exterieur" in full or re.search(r"\btae\b", full):
+        return "tae"
+    if "18m" in full or "18 m" in full or "tir en salle" in full:
+        return "18m"
+    if re.search(r"\b3d\b", full):
+        return "3d"
+    if "nature" in full:
+        return "nature"
+    return "autre"
+
+
+def national_city(raw_title: str) -> str:
+    # Séparer d'abord le vrai « à » de lieu (avant de supprimer les accents).
+    parts = re.split(r"\s+à\s+", raw_title, flags=re.I)
+    if len(parts) == 1:
+        parts = re.split(r"\s+a\s+", raw_title, flags=re.I)
+    if len(parts) == 1:
+        return ""
+    city = norm(parts[-1])
+    if re.fullmatch(r"(?:a\s+)?(?:venir|definir|determiner|confirmer)|nc|non renseigne", city.lower()):
+        return ""
+    return city
+
+
 def stable_id(detail_url, title, start_date):
     q = parse_qs(urlparse(detail_url).query)
     for key in ("id", "competition", "concours"):
@@ -153,10 +205,12 @@ def stable_id(detail_url, title, start_date):
 
 
 def page_url(start, end, ffta_dep_id, page):
-    params = [
-        ("dep[]", ffta_dep_id),
+    # inter=1 est le filtre FFTA « compétitions nationales et internationales ».
+    # Aucune restriction géographique pour ce passage ; filtrage des titres ensuite.
+    params = [] if ffta_dep_id is None else [("dep[]", ffta_dep_id)]
+    params += [
         ("discipline", "All"),
-        ("inter", "All"),
+        ("inter", "1" if ffta_dep_id is None else "All"),
         ("search", ""),
         ("univers", "All"),
         ("start", start.isoformat()),
@@ -261,7 +315,7 @@ def nearest_card(detail_link):
     return None
 
 
-def extract_cards(html, department_code):
+def extract_cards(html, department_code, national_only=False):
     soup = BeautifulSoup(html, "html.parser")
     rows = []
 
@@ -278,7 +332,11 @@ def extract_cards(html, department_code):
         if h2 is None:
             continue
 
-        title = norm(h2.get_text(" ", strip=True))
+        raw_title = h2.get_text(" ", strip=True)
+        title = norm(raw_title)
+        national = is_france_championship(title)
+        if national_only and not national:
+            continue
         detail = urljoin(BASE, detail_link["href"])
         text = norm(card.get_text(" ", strip=True))
         start_date, end_date = parse_date_label(text)
@@ -291,12 +349,16 @@ def extract_cards(html, department_code):
                 x for x in strings
                 if norm(x).lower().startswith("tir ")
                 or "arc exterieur" in norm(x).lower()
+                or (national and norm(x).lower().startswith(("para-tir", "para tir", "run archery")))
             ),
             "",
         )
 
-        discipline = classify_card(discipline_label, title, text)
-        if discipline not in ALLOWED:
+        discipline = (
+            classify_national(discipline_label, title, text) if national
+            else classify_card(discipline_label, title, text)
+        )
+        if discipline not in (NATIONAL_DISCIPLINES if national else ALLOWED):
             continue
 
         mandate = resolve_mandate(card, detail)
@@ -305,6 +367,8 @@ def extract_cards(html, department_code):
         m = re.search(r"\s+à\s+(.+)$", title, re.I)
         if m:
             city = norm(m.group(1))
+        if national:
+            city = national_city(raw_title)
 
         club = ""
         for x in strings:
@@ -335,7 +399,8 @@ def extract_cards(html, department_code):
             "end_date": end_date,
             "city": city,
             "club": club,
-            "department": department_code,
+            "department": NATIONAL_SCOPE if national else department_code,
+            **({"department_name": "Championnats de France", "national_championship": True} if national else {}),
             "detail_url": detail,
             "mandate_url": mandate,
             "source_url": detail,
@@ -385,6 +450,53 @@ def collect(start, end):
 
             time.sleep(REQUEST_DELAY)
 
+    # Un seul parcours national, en complément des neuf parcours locaux.
+    # Le filtre FFTA inclut aussi l'international ; les titres sont donc filtrés
+    # AVANT les appels réseau de recherche/validation du mandat.
+    print("\n=== Championnats de France (toutes régions) ===")
+    empty = 0
+    national_cards = 0
+    national_ids = set()
+    seen_pages = set()
+    for page in range(100):
+        url = page_url(start, end, None, page)
+        print(f"[national] page {page}")
+        html = get(url).text
+        links = tuple(
+            a["href"] for a in BeautifulSoup(html, "html.parser").find_all("a", href=True)
+            if norm(a.get_text(" ", strip=True)).lower() in ("detail", "détail")
+        )
+        national_cards += len(links)
+        if links and links in seen_pages:
+            # Pagination répétée : ne pas valider les mêmes mandats en boucle.
+            break
+        if links:
+            seen_pages.add(links)
+            empty = 0
+        else:
+            empty += 1
+            if empty >= 2:
+                break
+        national_rows = extract_cards(html, NATIONAL_SCOPE, national_only=True)
+        for row in national_rows:
+            national_ids.add(row["ffta_id"])
+            previous = all_rows.get(row["ffta_id"])
+            if previous and not row["mandate_url"] and previous["mandate_url"]:
+                row["mandate_url"] = previous["mandate_url"]
+            all_rows[row["ffta_id"]] = row
+        print(f"  -> {len(national_rows)} France sur {len(links)} fiches FFTA")
+        time.sleep(REQUEST_DELAY)
+    if not national_ids:
+        # Une page vide/inaccessible ne doit pas faire disparaître les anciens
+        # France au prochain remplacement du cache WordPress.
+        if OUT.exists():
+            previous = json.loads(OUT.read_text(encoding="utf-8"))
+            if any(is_france_championship(r.get("title", "")) and (r.get("end_date") or r.get("start_date", "")) >= start.isoformat()
+                   for r in previous.get("competitions", [])):
+                raise RuntimeError("Le calendrier national est vide : conservation du fichier précédent.")
+        print(f"  [national] Aucun championnat de France reconnu sur {national_cards} fiches FFTA.")
+    print(f"  [national] {len(national_ids)} championnats de France distincts")
+
     rows = sorted(
         all_rows.values(),
         key=lambda r: (
@@ -422,11 +534,12 @@ def main():
 
     OUT.write_text(
         json.dumps({
-            "version": 5,
+            "version": 6,
             "updated_at": now,
             "source": "FFTA competitions calendar",
             "departments": list(DEPARTMENT_FILTERS.keys()),
-            "disciplines": sorted(ALLOWED),
+            "national_championships": True,
+            "disciplines": sorted(NATIONAL_DISCIPLINES),
             "range": {
                 "start": start.isoformat(),
                 "end": end.isoformat(),
@@ -439,7 +552,7 @@ def main():
     mandates = sum(1 for r in rows if r["mandate_url"])
     by = {
         d: sum(1 for r in rows if r["discipline"] == d)
-        for d in sorted(ALLOWED)
+        for d in sorted(NATIONAL_DISCIPLINES)
     }
 
     print(
