@@ -58,17 +58,22 @@ jobs:
             exit 0
           fi
 
+          # Sauvegarder la nouvelle collecte avant de recharger la dernière
+          # branche main. Les résultats FFTA et autres fichiers sont préservés.
+          cp data/calendar.json "$RUNNER_TEMP/ffta-calendar.json"
           git config user.name "archers-agathois-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/calendar.json
-          git commit -m "Mise à jour automatique du calendrier FFTA"
 
-          # Le collecteur de résultats partage ce dépôt. Si un autre commit
-          # arrive durant la collecte, intégrer les modifications à jour et
-          # réessayer la publication sans forcer ni écraser d'autres fichiers.
           for attempt in 1 2 3 4 5; do
             git fetch origin main
-            git rebase origin/main
+            git reset --hard origin/main
+            cp "$RUNNER_TEMP/ffta-calendar.json" data/calendar.json
+            git add data/calendar.json
+            if git diff --cached --quiet; then
+              echo "Calendrier déjà à jour."
+              exit 0
+            fi
+            git commit -m "Mise à jour automatique du calendrier FFTA"
             if git push origin HEAD:main; then
               echo "Calendrier publié sur GitHub."
               exit 0
@@ -76,5 +81,6 @@ jobs:
             echo "Publication concurrente détectée (tentative $attempt/5)."
             sleep $((attempt * 2))
           done
+
           echo "::error::Échec de la publication du calendrier après 5 tentatives."
           exit 1
