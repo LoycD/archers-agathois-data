@@ -13,6 +13,8 @@ from urllib.parse import parse_qs, urlencode, urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "calendar.json"
@@ -44,6 +46,20 @@ HEADERS = {
 }
 REQUEST_DELAY = 0.20
 
+# Le site FFTA peut répondre ponctuellement 503/502/429.
+# Réessayer les seuls GET évite un échec sur une indisponibilité passagère.
+SESSION = requests.Session()
+SESSION.headers.update(HEADERS)
+SESSION.mount(
+    "https://",
+    HTTPAdapter(max_retries=Retry(
+        total=3,
+        backoff_factor=1,
+        status_forcelist=[429, 500, 502, 503, 504],
+        allowed_methods={"GET"},
+    )),
+)
+
 
 def norm(v: str) -> str:
     v = unicodedata.normalize("NFKD", v or "")
@@ -52,7 +68,7 @@ def norm(v: str) -> str:
 
 
 def get(url: str, timeout: int = 30):
-    r = requests.get(url, headers=HEADERS, timeout=timeout, allow_redirects=True)
+    r = SESSION.get(url, timeout=timeout, allow_redirects=True)
     r.raise_for_status()
     return r
 
