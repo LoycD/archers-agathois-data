@@ -1,6 +1,6 @@
 {
   "version": 6,
-  "updated_at": "2026-12-31T09:07:52+00:00",
+  "updated_at": "2026-12-31T20:14:26+00:00",
   "source": "FFTA competitions calendar",
   "departments": [
     "11",
@@ -783,21 +783,6 @@
       "status": ""
     },
     {
-      "ffta_id": "26716",
-      "title": "CHAMPIONNAT REGIONAL ADULTES SALLE a ROQUEBRUNE SUR ARGENT",
-      "discipline": "18m",
-      "discipline_label": "Tir a 18m",
-      "start_date": "2027-02-20",
-      "end_date": "2027-02-21",
-      "city": "",
-      "club": "(DRAGUIGNAN)",
-      "department": "84",
-      "detail_url": "https://www.ffta.fr/epreuve/26716",
-      "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/26716",
-      "status": ""
-    },
-    {
       "ffta_id": "28032",
       "title": "CHAMPIONNAT DE FRANCE MILITAIRE a BUXEROLLES",
       "discipline": "18m",
@@ -858,9 +843,9 @@
       "department": "fr",
       "department_name": "Championnats de France",
       "national_championship": true,
-      "detail_url": "https://www.ffta.fr/epreuve/25379",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/25379",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/25379",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/25379",
       "status": ""
     },
     {
@@ -1234,21 +1219,6 @@
       "status": ""
     },
     {
-      "ffta_id": "29442",
-      "title": "ACM - 3D a MONTFERRAND",
-      "discipline": "3d",
-      "discipline_label": "Tir 3d",
-      "start_date": "2027-06-05",
-      "end_date": "2027-06-06",
-      "city": "",
-      "club": "ACM-ARC CLUB MONTFERRAND",
-      "department": "11",
-      "detail_url": "https://www.ffta.fr/epreuve/29442",
-      "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/29442",
-      "status": ""
-    },
-    {
       "ffta_id": "29441",
       "title": "ACM - 3D a MONTFERRAND",
       "discipline": "3d",
@@ -1261,6 +1231,21 @@
       "detail_url": "https://www.ffta.fr/epreuve/29441",
       "mandate_url": "",
       "source_url": "https://www.ffta.fr/epreuve/29441",
+      "status": ""
+    },
+    {
+      "ffta_id": "29442",
+      "title": "ACM - 3D a MONTFERRAND",
+      "discipline": "3d",
+      "discipline_label": "Tir 3d",
+      "start_date": "2027-06-05",
+      "end_date": "2027-06-06",
+      "city": "",
+      "club": "ACM-ARC CLUB MONTFERRAND",
+      "department": "11",
+      "detail_url": "https://www.ffta.fr/epreuve/29442",
+      "mandate_url": "",
+      "source_url": "https://www.ffta.fr/epreuve/29442",
       "status": ""
     },
     {
@@ -1559,9 +1544,9 @@
       "department": "fr",
       "department_name": "Championnats de France",
       "national_championship": true,
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27662",
+      "detail_url": "https://www.ffta.fr/epreuve/27662",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27662",
+      "source_url": "https://www.ffta.fr/epreuve/27662",
       "status": ""
     },
     {
