@@ -1,6 +1,6 @@
 {
   "version": 6,
-  "updated_at": "2026-12-30T07:19:14+00:00",
+  "updated_at": "2026-12-31T07:23:46+00:00",
   "source": "FFTA competitions calendar",
   "departments": [
     "11",
@@ -28,8 +28,8 @@
     "taen"
   ],
   "range": {
-    "start": "2026-11-30",
-    "end": "2027-12-30"
+    "start": "2026-12-01",
+    "end": "2027-12-31"
   },
   "competitions": [
     {
@@ -1380,9 +1380,9 @@
       "department": "fr",
       "department_name": "Championnats de France",
       "national_championship": true,
-      "detail_url": "https://www.ffta.fr/epreuve/26632",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/26632",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/26632",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/26632",
       "status": ""
     },
     {
@@ -1442,9 +1442,9 @@
       "department": "fr",
       "department_name": "Championnats de France",
       "national_championship": true,
-      "detail_url": "https://www.ffta.fr/epreuve/27624",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27624",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27624",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27624",
       "status": ""
     },
     {
@@ -1459,9 +1459,9 @@
       "department": "fr",
       "department_name": "Championnats de France",
       "national_championship": true,
-      "detail_url": "https://www.ffta.fr/epreuve/27629",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27629",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27629",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27629",
       "status": ""
     },
     {
@@ -1476,9 +1476,9 @@
       "department": "fr",
       "department_name": "Championnats de France",
       "national_championship": true,
-      "detail_url": "https://www.ffta.fr/epreuve/27628",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27628",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27628",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27628",
       "status": ""
     },
     {
@@ -1493,9 +1493,9 @@
       "department": "fr",
       "department_name": "Championnats de France",
       "national_championship": true,
-      "detail_url": "https://www.ffta.fr/epreuve/27638",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27638",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27638",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27638",
       "status": ""
     },
     {
@@ -1510,9 +1510,9 @@
       "department": "fr",
       "department_name": "Championnats de France",
       "national_championship": true,
-      "detail_url": "https://www.ffta.fr/epreuve/27640",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27640",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27640",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27640",
       "status": ""
     },
     {
@@ -1527,9 +1527,9 @@
       "department": "fr",
       "department_name": "Championnats de France",
       "national_championship": true,
-      "detail_url": "https://www.ffta.fr/epreuve/27639",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27639",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27639",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27639",
       "status": ""
     },
     {
@@ -1559,9 +1559,9 @@
       "department": "fr",
       "department_name": "Championnats de France",
       "national_championship": true,
-      "detail_url": "https://www.ffta.fr/epreuve/27662",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27662",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27662",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27662",
       "status": ""
     },
     {
@@ -1576,9 +1576,9 @@
       "department": "fr",
       "department_name": "Championnats de France",
       "national_championship": true,
-      "detail_url": "https://www.ffta.fr/epreuve/27678",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27678",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27678",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27678",
       "status": ""
     },
     {
@@ -1593,9 +1593,9 @@
       "department": "fr",
       "department_name": "Championnats de France",
       "national_championship": true,
-      "detail_url": "https://www.ffta.fr/epreuve/27685",
+      "detail_url": "https://www.ffta.fr/index.php/epreuve/27685",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/27685",
+      "source_url": "https://www.ffta.fr/index.php/epreuve/27685",
       "status": ""
     },
     {
