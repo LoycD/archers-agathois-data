@@ -27,7 +27,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: ffta-calendar-collector
+  group: ffta-data-writers
   cancel-in-progress: false
 
 jobs:
@@ -62,4 +62,19 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add data/calendar.json
           git commit -m "Mise à jour automatique du calendrier FFTA"
-          git push
+
+          # Le collecteur de résultats partage ce dépôt. Si un autre commit
+          # arrive durant la collecte, intégrer les modifications à jour et
+          # réessayer la publication sans forcer ni écraser d'autres fichiers.
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then
+              echo "Calendrier publié sur GitHub."
+              exit 0
+            fi
+            echo "Publication concurrente détectée (tentative $attempt/5)."
+            sleep $((attempt * 2))
+          done
+          echo "::error::Échec de la publication du calendrier après 5 tentatives."
+          exit 1
