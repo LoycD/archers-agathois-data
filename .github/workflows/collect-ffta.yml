@@ -73,18 +73,24 @@ jobs:
             exit 0
           fi
 
+          # Sauvegarder les données produites puis repartir du dernier main.
+          # Seuls les deux JSON de résultats sont remplacés, jamais le calendrier.
+          cp data/results.json "$RUNNER_TEMP/ffta-results.json"
+          cp data/processed.json "$RUNNER_TEMP/ffta-processed.json"
           git config user.name "archers-agathois-bot"
           git config user.email "actions@users.noreply.github.com"
 
-          git add data/results.json data/processed.json
-          git commit -m "Mise à jour automatique des résultats FFTA"
-
-          # Les deux collecteurs partagent le dépôt GitHub. Un autre commit
-          # peut arriver pendant la collecte : intégrer les changements sans
-          # écraser les données avant chaque tentative de publication.
           for attempt in 1 2 3 4 5; do
             git fetch origin main
-            git rebase origin/main
+            git reset --hard origin/main
+            cp "$RUNNER_TEMP/ffta-results.json" data/results.json
+            cp "$RUNNER_TEMP/ffta-processed.json" data/processed.json
+            git add data/results.json data/processed.json
+            if git diff --cached --quiet; then
+              echo "Résultats déjà à jour."
+              exit 0
+            fi
+            git commit -m "Mise à jour automatique des résultats FFTA"
             if git push origin HEAD:main; then
               echo "Résultats publiés sur GitHub."
               exit 0
@@ -92,5 +98,6 @@ jobs:
             echo "Publication concurrente détectée (tentative $attempt/5)."
             sleep $((attempt * 2))
           done
+
           echo "::error::Échec de la publication des résultats après 5 tentatives."
           exit 1
