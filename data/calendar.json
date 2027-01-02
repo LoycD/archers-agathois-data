@@ -1,6 +1,6 @@
 {
   "version": 6,
-  "updated_at": "2027-01-01T20:31:07+00:00",
+  "updated_at": "2027-01-02T07:10:32+00:00",
   "source": "FFTA competitions calendar",
   "departments": [
     "11",
@@ -28,8 +28,8 @@
     "taen"
   ],
   "range": {
-    "start": "2026-12-02",
-    "end": "2028-01-01"
+    "start": "2026-12-03",
+    "end": "2028-01-02"
   },
   "competitions": [
     {
@@ -612,9 +612,9 @@
       "city": "",
       "club": "(LUNEL)",
       "department": "34",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27122",
+      "detail_url": "https://www.ffta.fr/epreuve/27122",
       "mandate_url": "https://extranet.ffta.fr/medias/documents_epreuves/112410821353d3.pdf",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27122",
+      "source_url": "https://www.ffta.fr/epreuve/27122",
       "status": ""
     },
     {
@@ -627,9 +627,9 @@
       "city": "",
       "club": "(ST CYPRIEN)",
       "department": "66",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27132",
+      "detail_url": "https://www.ffta.fr/epreuve/27132",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27132",
+      "source_url": "https://www.ffta.fr/epreuve/27132",
       "status": "cancelled"
     },
     {
@@ -1117,9 +1117,9 @@
       "city": "",
       "club": "(BEZIERS)",
       "department": "34",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/29424",
+      "detail_url": "https://www.ffta.fr/epreuve/29424",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/29424",
+      "source_url": "https://www.ffta.fr/epreuve/29424",
       "status": ""
     },
     {
@@ -1213,24 +1213,9 @@
       "city": "",
       "club": "(AGDE)",
       "department": "34",
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/29438",
+      "detail_url": "https://www.ffta.fr/epreuve/29438",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/29438",
-      "status": ""
-    },
-    {
-      "ffta_id": "29442",
-      "title": "ACM - 3D a MONTFERRAND",
-      "discipline": "3d",
-      "discipline_label": "Tir 3d",
-      "start_date": "2027-06-05",
-      "end_date": "2027-06-06",
-      "city": "",
-      "club": "ACM-ARC CLUB MONTFERRAND",
-      "department": "11",
-      "detail_url": "https://www.ffta.fr/epreuve/29442",
-      "mandate_url": "",
-      "source_url": "https://www.ffta.fr/epreuve/29442",
+      "source_url": "https://www.ffta.fr/epreuve/29438",
       "status": ""
     },
     {
@@ -1246,6 +1231,21 @@
       "detail_url": "https://www.ffta.fr/epreuve/29441",
       "mandate_url": "",
       "source_url": "https://www.ffta.fr/epreuve/29441",
+      "status": ""
+    },
+    {
+      "ffta_id": "29442",
+      "title": "ACM - 3D a MONTFERRAND",
+      "discipline": "3d",
+      "discipline_label": "Tir 3d",
+      "start_date": "2027-06-05",
+      "end_date": "2027-06-06",
+      "city": "",
+      "club": "ACM-ARC CLUB MONTFERRAND",
+      "department": "11",
+      "detail_url": "https://www.ffta.fr/epreuve/29442",
+      "mandate_url": "",
+      "source_url": "https://www.ffta.fr/epreuve/29442",
       "status": ""
     },
     {
@@ -1444,9 +1444,9 @@
       "department": "fr",
       "department_name": "Championnats de France",
       "national_championship": true,
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27629",
+      "detail_url": "https://www.ffta.fr/epreuve/27629",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27629",
+      "source_url": "https://www.ffta.fr/epreuve/27629",
       "status": ""
     },
     {
@@ -1461,9 +1461,9 @@
       "department": "fr",
       "department_name": "Championnats de France",
       "national_championship": true,
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27628",
+      "detail_url": "https://www.ffta.fr/epreuve/27628",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27628",
+      "source_url": "https://www.ffta.fr/epreuve/27628",
       "status": ""
     },
     {
@@ -1478,9 +1478,9 @@
       "department": "fr",
       "department_name": "Championnats de France",
       "national_championship": true,
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27638",
+      "detail_url": "https://www.ffta.fr/epreuve/27638",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27638",
+      "source_url": "https://www.ffta.fr/epreuve/27638",
       "status": ""
     },
     {
@@ -1495,9 +1495,9 @@
       "department": "fr",
       "department_name": "Championnats de France",
       "national_championship": true,
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27640",
+      "detail_url": "https://www.ffta.fr/epreuve/27640",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27640",
+      "source_url": "https://www.ffta.fr/epreuve/27640",
       "status": ""
     },
     {
@@ -1512,9 +1512,9 @@
       "department": "fr",
       "department_name": "Championnats de France",
       "national_championship": true,
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27639",
+      "detail_url": "https://www.ffta.fr/epreuve/27639",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27639",
+      "source_url": "https://www.ffta.fr/epreuve/27639",
       "status": ""
     },
     {
@@ -1544,9 +1544,9 @@
       "department": "fr",
       "department_name": "Championnats de France",
       "national_championship": true,
-      "detail_url": "https://www.ffta.fr/index.php/epreuve/27662",
+      "detail_url": "https://www.ffta.fr/epreuve/27662",
       "mandate_url": "",
-      "source_url": "https://www.ffta.fr/index.php/epreuve/27662",
+      "source_url": "https://www.ffta.fr/epreuve/27662",
       "status": ""
     },
     {
